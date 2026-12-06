@@ -1,0 +1,446 @@
+abandon|The crew had to abandon the sinking ship.
+absence|His absence from the meeting was noticed by everyone.
+accommodate|The hotel can accommodate up to three hundred guests.
+acknowledge|She refused to acknowledge her mistake.
+acquire|He worked hard to acquire new skills.
+adolescent|Many adolescent students struggle with confidence.
+affection|The old man showed great affection for his dog.
+agency|She works for a travel agency in the city center.
+alter|We had to alter our plans because of the storm.
+ambassador|The ambassador met the president yesterday.
+ambitious|He is an ambitious young lawyer.
+anticipate|We anticipate heavy traffic this evening.
+apprentice|He started as an apprentice in a carpenter's shop.
+aptitude|She has a natural aptitude for languages.
+assure|I can assure you that the food is safe.
+attack|The army planned a sudden attack at dawn.
+bargain|The coat was a real bargain at half price.
+benefactor|A wealthy benefactor paid for the new library.
+blend|Blend the eggs and sugar until smooth.
+bond|Years of hardship created a strong bond between them.
+boom|The city enjoyed an economic boom in the 1990s.
+brief|Please keep your speech brief.
+brilliant|She came up with a brilliant idea.
+broadcast|The match will be broadcast live tonight.
+casual|He wore casual clothes to the party.
+caution|Drive with caution on wet roads.
+certificate|She received a certificate for completing the course.
+circulate|Blood circulates through the body.
+circumstance|Under no circumstance should you open this door.
+collapse|The old bridge collapsed after the flood.
+commission|The artist received a commission to paint the mayor's portrait.
+compensate|The company will compensate workers for their lost time.
+complaint|He made a formal complaint about the noise.
+complement|The wine is a perfect complement to the meal.
+confess|The thief finally confessed to the crime.
+confine|Doctors confined the patient to bed for a week.
+conquer|The army tried to conquer the neighboring land.
+console|Friends tried to console her after the loss.
+contrary|Contrary to popular belief, the book was a success.
+cope|It is hard to cope with so much stress.
+creature|The sea is full of strange creatures.
+criticism|He accepted the criticism calmly.
+currency|The euro is the currency of many countries.
+decent|They offered me a decent salary.
+defeat|Our team suffered a heavy defeat last night.
+deliberate|It was a deliberate attempt to hide the truth.
+departure|The departure of the train was delayed.
+derive|Many English words derive from Latin.
+desperate|The villagers were desperate for clean water.
+destruction|The storm left destruction in its path.
+deter|High prices deter many people from buying.
+devastate|The earthquake devastated the small town.
+devise|They devised a plan to save money.
+diligent|She is a diligent student who never skips class.
+discourage|Bad weather may discourage visitors.
+disguise|He wore a wig as a disguise.
+dismiss|The boss dismissed the idea at once.
+dispute|The two countries are in a dispute over land.
+dissolve|Sugar dissolves quickly in hot water.
+distinct|The two languages have distinct sounds.
+domestic|The airline operates domestic flights only.
+dominant|The dominant player scored two goals.
+dose|Take one dose of the medicine every morning.
+draft|I wrote the first draft of my essay today.
+drain|Please drain the water from the pasta.
+drift|The boat drifted slowly down the river.
+dynasty|The Qajar dynasty ruled Iran for over a century.
+ease|She answered the questions with ease.
+elegant|She wore an elegant black dress.
+embrace|They embraced each other at the airport.
+encounter|We encountered a few problems on the way.
+endure|He had to endure years of hardship.
+enforce|The police enforce the law in the city.
+entire|I spent the entire day reading.
+envy|He looked at her new car with envy.
+evident|It was evident that she was tired.
+exaggerate|Don't exaggerate; it wasn't that bad.
+exceed|Speeds must not exceed fifty kilometers per hour.
+execute|The team executed the plan perfectly.
+exhausting|It was an exhausting trip.
+expedition|The expedition reached the mountain top in May.
+expertise|She has great expertise in finance.
+exploit|Some companies exploit cheap labor.
+extensive|The storm caused extensive damage.
+extent|We don't know the full extent of the damage.
+fade|The colors faded in the sun.
+famine|A terrible famine hit the region.
+fate|Nobody can escape their fate.
+fierce|The two teams had a fierce competition.
+fraction|Only a small fraction of the money was spent.
+fracture|He suffered a fracture in his left leg.
+furthermore|The plan is cheap; furthermore, it is simple.
+gamble|It was a gamble to start a business in that city.
+gaze|She gazed at the stars for hours.
+gender|The survey included people of every gender.
+glance|He glanced at his watch.
+grasp|The students quickly grasped the idea.
+grateful|I am grateful for your help.
+grief|She was overcome by grief at his death.
+harvest|Farmers began the wheat harvest in June.
+heritage|The old city is part of our cultural heritage.
+hesitate|Don't hesitate to call me if you need help.
+hinder|Heavy rain hindered the rescue work.
+horizon|The sun slowly sank below the horizon.
+humble|He is a humble man despite his success.
+illusion|The mirror creates an illusion of space.
+imitate|Children often imitate their parents.
+implement|The school will implement the new rules next week.
+incident|The incident was reported to the police.
+independence|The country gained its independence in 1960.
+inherit|She inherited a large farm from her uncle.
+inquire|I called to inquire about the price.
+insight|The book gives a deep insight into the human mind.
+institution|The bank is a respected financial institution.
+interior|The interior of the house is very modern.
+invade|The army invaded the neighboring country.
+irritate|Loud noises irritate me.
+jealous|She felt jealous of her sister's success.
+justice|Everyone deserves justice.
+liberty|The statue is a symbol of liberty.
+literary|He won an important literary prize.
+loyal|A loyal friend never leaves you.
+luxury|They stayed in a luxury hotel.
+magnificent|We had a magnificent view of the sea.
+massive|A massive wave hit the shore.
+maximum|The maximum speed here is 80 kilometers per hour.
+mercy|The judge showed mercy to the young man.
+merit|The idea has some merit.
+miserable|We were cold and miserable in the rain.
+modest|She is modest about her achievements.
+mutual|They share a mutual respect.
+necessity|Water is a necessity of life.
+neglect|He neglected his health for years.
+noble|It was a noble act to save the child.
+nourish|Good food nourishes the body.
+nuclear|The country built a nuclear power plant.
+originate|The tradition originated in ancient Persia.
+outcome|We are waiting for the outcome of the election.
+overlook|Don't overlook the small details.
+persist|If the pain persists, see a doctor.
+pile|There was a pile of books on the desk.
+plot|The plot of the movie is hard to follow.
+portray|The film portrays the life of a famous poet.
+postpone|They postponed the meeting until next week.
+precious|Time is more precious than money.
+prejudice|He fought against prejudice all his life.
+presume|I presume you have already eaten.
+priority|Safety is our first priority.
+privacy|Everyone has the right to privacy.
+profound|The book had a profound effect on me.
+prospect|The prospect of winning made them excited.
+prosper|The business began to prosper.
+province|Fars is a large province in Iran.
+punishment|The punishment was too harsh.
+rebel|The rebels attacked the government building.
+recommend|I recommend this restaurant to everyone.
+refuge|The mountain cave gave them refuge from the storm.
+relief|It was a relief to hear the good news.
+remote|They live in a remote village.
+reproduce|Rabbits reproduce very quickly.
+resign|The minister resigned last week.
+restore|Workers restored the old palace.
+retreat|The army was forced to retreat.
+retrieve|The dog retrieved the ball from the river.
+revenge|He wanted revenge for his brother's death.
+revolution|The Industrial Revolution changed the world.
+ridiculous|That is a ridiculous excuse.
+rival|The two companies are fierce rivals.
+routine|My morning routine starts with a cup of tea.
+rumor|There is a rumor that the school will close.
+scatter|Seeds were scattered across the field.
+scheme|The government announced a new housing scheme.
+seize|Police seized a large amount of drugs.
+seldom|He seldom eats meat.
+sensible|It is sensible to save some money.
+shallow|The river is too shallow for boats.
+sneak|He sneaked out of the room quietly.
+sorrow|Her eyes were full of sorrow.
+span|The bridge spans two kilometers.
+spectacle|The fireworks were a wonderful spectacle.
+stubborn|My brother is too stubborn to change his mind.
+sustain|The farm can sustain fifty families.
+swift|The swift response saved many lives.
+sympathy|We have deep sympathy for the victims.
+tame|The lion in the circus was tame.
+tempt|Don't let the sweets tempt you.
+tender|The meat was soft and tender.
+terrific|We had a terrific time at the party.
+tolerate|I can't tolerate noise when I study.
+tragedy|The accident was a terrible tragedy.
+trait|Honesty is a valuable trait.
+tremendous|She made a tremendous effort.
+trigger|Dust can trigger an allergy.
+triumph|The team celebrated its triumph.
+underlying|The underlying cause of the problem is poverty.
+unify|The king tried to unify the country.
+urgent|I have an urgent message for you.
+vanish|The magician made the coin vanish.
+venture|They started a new business venture.
+vessel|A large vessel entered the port.
+vital|Water is vital for life.
+withdraw|He withdrew some money from the bank.
+worship|People gather to worship every Friday.
+yield|The farm yields a lot of rice every year.
+absurd|It is absurd to expect results without effort.
+accountable|Leaders must be accountable for their decisions.
+acute|He felt an acute pain in his chest.
+adapt|Animals must adapt to a changing climate.
+adhere|All workers must adhere to the safety rules.
+advocate|She is an advocate for children's rights.
+aggregate|The aggregate score of the two games was five to three.
+allocate|The city will allocate more money to schools.
+analytic|She has a sharp analytic mind.
+assess|Teachers assess students every month.
+asset|Good health is a great asset.
+assimilate|Immigrants try to assimilate into the new culture.
+attempt|He made an attempt to climb the mountain.
+audit|The company has an audit every year.
+authorize|Only the manager can authorize this payment.
+awareness|The campaign raised awareness about pollution.
+boost|The new law will boost the economy.
+brainstorm|We brainstormed ideas for the project.
+bribe|The official was fired for taking a bribe.
+budget|We have a limited budget for the trip.
+cease|The company ceased production in March.
+certify|The doctor certified that he was healthy.
+chaotic|The market was chaotic on the first day.
+cite|The writer cited three sources in her essay.
+coherent|He gave a clear and coherent answer.
+collaborate|Scientists from many countries collaborated on the study.
+collision|The collision happened at the crossroads.
+commence|The ceremony will commence at noon.
+commodity|Oil is an important commodity.
+compassionate|A compassionate nurse sat with the patient.
+compel|The law compels drivers to wear seat belts.
+competent|She is a competent and honest manager.
+compile|He compiled a list of useful websites.
+compress|Compress the files before sending them.
+conform|All buildings must conform to the safety code.
+contaminate|Waste from the factory contaminated the river.
+contradict|His actions contradict his words.
+cooperate|The two companies agreed to cooperate.
+coordinate|She coordinates the work of ten teams.
+correlate|Income and education often correlate.
+corrupt|The corrupt official was arrested.
+counterpart|The president met his French counterpart.
+credible|The witness seemed credible.
+curb|The government wants to curb rising prices.
+deceptive|Appearances can be deceptive.
+defer|He deferred his studies for a year.
+deficiency|Iron deficiency can make you feel tired.
+definitive|The report gave a definitive answer.
+denote|The red light denotes danger.
+deterioration|There was a sharp deterioration in his health.
+deviate|Don't deviate from the plan.
+devoid|The desert is almost devoid of life.
+diagnose|The doctor diagnosed the illness quickly.
+differentiate|It is hard to differentiate between the twins.
+disclose|The company refused to disclose the price.
+discord|Money caused discord in the family.
+dispose|Please dispose of the waste properly.
+disprove|No one could disprove his theory.
+disrupt|Heavy snow disrupted the train service.
+distinctive|The singer has a distinctive voice.
+diverge|The two roads diverge at the bridge.
+diversity|The city is known for its cultural diversity.
+dominance|The team's dominance lasted for years.
+dynamic|He is a dynamic and energetic leader.
+elusive|Success remained elusive for many years.
+emit|Factories emit smoke into the air.
+emphasis|The school puts great emphasis on reading.
+enact|Parliament enacted a new law last year.
+endorse|The famous actor endorsed the product.
+ensure|Please ensure that all doors are locked.
+envious|She was envious of his success.
+equate|Don't equate wealth with happiness.
+equivalent|One mile is roughly equivalent to 1.6 kilometers.
+erroneous|The report contained erroneous information.
+essence|The essence of the plan is simple.
+ethics|Medical ethics protect patients.
+excel|She excels in mathematics.
+exceptional|He showed exceptional courage.
+excess|Remove the excess water from the pan.
+explicit|The instructions were explicit and clear.
+extension|You can ask for an extension of the deadline.
+extinction|Many animals are in danger of extinction.
+fabulous|We had a fabulous holiday.
+federation|The country is a federation of fifty states.
+festive|The streets looked festive at New Year.
+fluid|Drink plenty of fluids.
+forthcoming|The forthcoming election is important.
+foster|Good teachers foster a love of learning.
+framework|The law sets the framework for new projects.
+frantic|There was a frantic search for the missing child.
+fraud|He went to prison for fraud.
+generate|Wind farms generate clean electricity.
+gorgeous|The view from the hotel was gorgeous.
+gratify|It gratified him to see her succeed.
+guidance|Students need guidance in choosing a career.
+habitual|He is a habitual liar.
+hazard|Smoking is a health hazard.
+heredity|Eye color is determined by heredity.
+hierarchy|There is a strict hierarchy in the army.
+homogeneous|The population is fairly homogeneous.
+hone|She honed her skills through practice.
+humane|Zoos should treat animals in a humane way.
+hypothesis|The scientist tested her hypothesis.
+ideology|The party follows a left-wing ideology.
+immune|Vaccines make you immune to the disease.
+imperative|It is imperative that we act now.
+improvise|The musician improvised a beautiful tune.
+impulse|He bought the shoes on impulse.
+inadvertent|It was an inadvertent mistake.
+incentive|Lower taxes give companies an incentive to invest.
+indicate|Dark clouds indicate rain.
+induce|Some drugs induce sleep.
+inevitable|Change is inevitable.
+infrastructure|The country needs better infrastructure.
+inhibit|Cold weather inhibits plant growth.
+inseparable|The two friends are inseparable.
+integral|Sport is an integral part of school life.
+integrate|They integrated the new software into the system.
+integrity|He is a man of great integrity.
+intellect|She is admired for her sharp intellect.
+interpret|Different people interpret the poem differently.
+intimate|They had an intimate conversation.
+invalid|The password you entered is invalid.
+invoke|The lawyer invoked an old law.
+justify|Nothing can justify violence.
+keen|He is keen on learning languages.
+latitude|The city lies at a latitude of 35 degrees north.
+legacy|The writer left a rich legacy.
+legislate|Parliament legislates on tax matters.
+legitimate|It was a legitimate business.
+magnify|A microscope magnifies small objects.
+mainstream|The idea is now part of the mainstream.
+mandatory|Wearing a helmet is mandatory.
+manifest|His fear was manifest in his eyes.
+manipulate|Advertisers try to manipulate our choices.
+masterpiece|The Mona Lisa is a famous masterpiece.
+mechanism|The lock has a simple mechanism.
+mend|She mended the torn shirt.
+merchandise|The store sells official team merchandise.
+mere|It was a mere accident.
+metabolism|Exercise speeds up your metabolism.
+minimal|The damage was minimal.
+mobilize|The government mobilized rescue teams.
+morale|Morale was low after the defeat.
+mortgage|They took out a mortgage to buy a house.
+motive|The police could not find a motive for the crime.
+multitude|A multitude of stars filled the sky.
+notion|He has a strange notion about money.
+notorious|The area is notorious for crime.
+novelty|The toy was a novelty for the children.
+nuisance|The noise from the road is a nuisance.
+obstruct|A fallen tree obstructed the road.
+omission|The omission of his name was an error.
+ongoing|The investigation is ongoing.
+onset|The onset of winter was early this year.
+outlook|The economic outlook is positive.
+outrage|The decision caused public outrage.
+overall|Overall, the results are good.
+oversee|A manager oversees the whole project.
+partiality|The judge was accused of partiality.
+penalize|Teams are penalized for late arrival.
+permanent|He has a permanent job at the bank.
+phase|The project is in its final phase.
+pioneer|She was a pioneer of modern medicine.
+pledge|They pledged to protect the forest.
+plunge|Prices plunged after the news.
+precise|Please give me precise directions.
+predominant|Blue is the predominant color in the room.
+premise|The argument is based on a false premise.
+prescribe|The doctor prescribed some medicine.
+prevail|Common sense will prevail in the end.
+prevalent|The disease is prevalent in hot countries.
+prohibit|Smoking is prohibited in the building.
+prolong|Don't prolong the meeting unnecessarily.
+prophecy|The old prophecy came true.
+proponent|He is a strong proponent of free education.
+proximity|The hotel is in close proximity to the beach.
+publicize|The company publicized its new product.
+pursuit|Her pursuit of happiness took her abroad.
+rehearse|The actors rehearsed the scene all day.
+reflex|Blinking is a natural reflex.
+refine|The team refined the design.
+regime|The old regime fell in 1979.
+reject|The committee rejected the offer.
+remedy|Rest is the best remedy for a cold.
+render|The storm rendered the road unusable.
+replenish|Drink water to replenish lost fluids.
+reputable|Buy from a reputable seller.
+resourceful|She is a resourceful young woman.
+respective|The two leaders returned to their respective countries.
+restrict|The law restricts the use of plastic bags.
+revenue|The shop's revenue doubled this year.
+rigid|The rules are too rigid.
+rubbish|Put the rubbish in the bin.
+sacrifice|Parents often make sacrifices for their children.
+scope|The scope of the project is huge.
+scorn|He looked at the idea with scorn.
+sector|The bank sector grew last year.
+seizure|He had a seizure and fell down.
+sequence|Follow the steps in the right sequence.
+significance|The date has great historical significance.
+signify|A white flag signifies surrender.
+sinister|There was something sinister about the house.
+skeptic|He is a skeptic who doubts everything.
+soar|Prices soared after the announcement.
+soothe|Soft music soothes the baby.
+spatial|He has excellent spatial skills.
+specify|Please specify your date of birth.
+spontaneous|Her laugh was warm and spontaneous.
+sterile|The doctor used sterile gloves.
+straightforward|The instructions were clear and straightforward.
+stranded|They were stranded at the airport overnight.
+strife|The country suffered years of strife.
+subsequent|Subsequent events proved him right.
+subsidy|Farmers receive a government subsidy.
+subsist|Many families subsist on very little.
+substitute|You can use honey as a substitute for sugar.
+surplus|The country has a surplus of wheat.
+susceptible|Old people are susceptible to colds.
+suspend|The school suspended the student for a week.
+synthesis|The synthesis of the two ideas was brilliant.
+tangle|My earphones were in a tangle.
+tenant|The tenant pays rent every month.
+theoretical|He has only theoretical knowledge.
+transaction|The bank recorded every transaction.
+transition|The country is in transition to democracy.
+transmit|The antenna transmits radio signals.
+tribute|They paid tribute to the great poet.
+undertake|She undertook a difficult task.
+unrest|There was political unrest in the capital.
+upgrade|I upgraded my phone yesterday.
+utility|Water and electricity are public utilities.
+validate|Please validate your ticket before boarding.
+vanity|Vanity made him look in every mirror.
+verify|Please verify your email address.
+viable|The plan is not economically viable.
+vigorous|He does vigorous exercise every day.
+violate|Drivers who violate the rules pay a fine.
+virtue|Patience is a great virtue.
+voluntary|The work is voluntary, not paid.
+vow|He made a vow to never lie again.
+widespread|There is widespread support for the idea.
