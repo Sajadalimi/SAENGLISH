@@ -1199,3 +1199,1203 @@ book,unit,word,fa
 2,30,strip,نوار؛ لخت کردن
 2,30,swear,قسم خوردن
 2,30,swing,تاب خوردن
+3,1,acre,جریب (واحد زمین)
+3,1,afterlife,زندگی پس از مرگ
+3,1,archaeology,باستان‌شناسی
+3,1,chamber,اتاق، مجلس
+3,1,channel,کانال، مجرا
+3,1,core,هسته، مرکز
+3,1,corridor,راهرو
+3,1,distinct,متمایز، مشخص
+3,1,elite,نخبه
+3,1,engineer,مهندس
+3,1,found,پیدا کرد (گذشته find)
+3,1,gap,شکاف، فاصله
+3,1,glory,افتخار، شکوه
+3,1,interior,داخلی؛ فضای داخلی
+3,1,lion,شیر
+3,1,role,نقش
+3,1,royal,سلطنتی
+3,1,sole,تنها، یگانه؛ کف پا
+3,1,stairs,پله‌ها
+3,1,surface,سطح
+3,2,agreement,توافق
+3,2,arise,پیش آمدن، برخاستن
+3,2,benefactor,نیکوکار، حامی
+3,2,blacksmith,آهنگر
+3,2,chimney,دودکش
+3,2,compensate,جبران کردن
+3,2,encounter,مواجه شدن، برخورد کردن
+3,2,exceed,فراتر رفتن از
+3,2,forge,جعل کردن؛ آهنگری
+3,2,humble,فروتن
+3,2,iron,آهن؛ اتو
+3,2,ladder,نردبان
+3,2,modest,متواضع، ساده
+3,2,occupy,اشغال کردن
+3,2,penny,پنی (سکه کوچک)
+3,2,preach,موعظه کردن
+3,2,prosper,پیشرفت کردن، ثروتمند شدن
+3,2,province,استان
+3,2,satisfaction,رضایت
+3,2,sustain,حفظ کردن، تحمل کردن
+3,3,acquire,به دست آوردن
+3,3,awkward,ناجور، دست‌وپاچلفتی
+3,3,caretaker,سرایدار، مراقب
+3,3,deceive,فریب دادن
+3,3,discourage,دلسرد کردن
+3,3,fake,تقلبی، جعلی
+3,3,hatred,نفرت
+3,3,hut,کلبه
+3,3,inferior,پست‌تر، پایین‌تر
+3,3,lodge,اقامت گزیدن؛ کلبه
+3,3,neglect,غفلت کردن، نادیده گرفتن
+3,3,newcomer,تازه‌وارد
+3,3,offense,جرم، توهین
+3,3,overlook,نادیده گرفتن؛ مشرف بودن
+3,3,repay,بازپرداخت کردن
+3,3,ridiculous,مضحک
+3,3,satisfactory,رضایت‌بخش
+3,3,shepherd,چوپان
+3,3,venture,ماجراجویی؛ سرمایه‌گذاری پرخطر
+3,3,wheat,گندم
+3,4,alley,کوچه
+3,4,ax,تبر
+3,4,bunch,دسته، خوشه
+3,4,chore,کار خانه
+3,4,decent,شایسته، آبرومند
+3,4,disgraceful,شرم‌آور
+3,4,elbow,آرنج
+3,4,grateful,سپاسگزار
+3,4,irritate,عصبانی کردن، تحریک کردن
+3,4,kid,بچه؛ شوخی کردن
+3,4,loose,شل، گشاد
+3,4,offend,رنجاندن
+3,4,overnight,یک‌شبه
+3,4,persist,اصرار ورزیدن، ادامه دادن
+3,4,pine,کاج؛ آرزو کردن
+3,4,scar,زخم‌کوب، جای زخم
+3,4,sensation,احساس، هیجان
+3,4,sled,سورتمه
+3,4,tease,اذیت کردن (شوخی)
+3,4,valentine,ولنتاین، معشوق
+3,5,acquaint,آشنا کردن
+3,5,cemetery,قبرستان
+3,5,creature,موجود، مخلوق
+3,5,curse,نفرین
+3,5,disguise,مبدل کردن، پنهان کردن
+3,5,fancy,شیک، خیال‌پردازی کردن
+3,5,flashlight,چراغ‌قوه
+3,5,hood,کلاه، کاپوت
+3,5,inhabitant,ساکن
+3,5,nourish,تغذیه کردن، پرورش دادن
+3,5,pirate,دزد دریایی
+3,5,publication,انتشار، نشریه
+3,5,riddle,معما
+3,5,rot,پوسیدن
+3,5,shortly,به‌زودی
+3,5,skeleton,اسکلت
+3,5,spoil,خراب کردن، لوس کردن
+3,5,starve,از گرسنگی مردن
+3,5,thrill,هیجان، ذوق
+3,5,wicked,شرور
+3,6,alert,هوشیار؛ هشدار
+3,6,broadcast,پخش کردن
+3,6,bulletin,اطلاعیه، بولتن
+3,6,bump,برخورد کردن؛ برآمدگی
+3,6,chop,خرد کردن
+3,6,closet,کمد
+3,6,console,دلداری دادن
+3,6,district,ناحیه، منطقه
+3,6,drawer,کشو
+3,6,endure,تحمل کردن
+3,6,execute,اجرا کردن؛ اعدام کردن
+3,6,grasp,چنگ زدن، درک کردن
+3,6,rear,عقب؛ پرورش دادن
+3,6,senator,سناتور
+3,6,skull,جمجمه
+3,6,stir,هم زدن
+3,6,tap,ضربه آرام زدن؛ شیر آب
+3,6,tremendous,بسیار بزرگ، عظیم
+3,6,underneath,زیر، در زیر
+3,6,worm,کرم
+3,7,abandon,رها کردن، ترک کردن
+3,7,ambitious,جاه‌طلب
+3,7,bark,پارس کردن؛ پوست درخت
+3,7,bay,خلیج کوچک
+3,7,brilliant,درخشان، بسیار باهوش
+3,7,chin,چانه
+3,7,complaint,شکایت
+3,7,deaf,ناشنوا
+3,7,enthusiastic,مشتاق، پرشور
+3,7,expedition,سفر اکتشافی
+3,7,horizon,افق
+3,7,loyal,وفادار
+3,7,mayor,شهردار
+3,7,mutual,متقابل، مشترک
+3,7,overweight,اضافه‌وزن
+3,7,refuge,پناهگاه
+3,7,restore,بازگرداندن، ترمیم کردن
+3,7,rub,مالیدن
+3,7,senses,حواس
+3,7,veterinarian,دامپزشک
+3,8,anniversary,سالگرد
+3,8,arithmetic,حساب، علم حساب
+3,8,ashamed,شرمنده
+3,8,burst,ترکیدن
+3,8,carpenter,نجار
+3,8,coal,زغال‌سنگ
+3,8,couch,مبل راحتی، کاناپه
+3,8,drip,چکیدن
+3,8,elegant,زیبا، برازنده
+3,8,fabric,پارچه
+3,8,highlands,ارتفاعات
+3,8,ivory,عاج
+3,8,mill,آسیاب، کارخانه
+3,8,needle,سوزن
+3,8,polish,صیقل دادن، واکس زدن
+3,8,sew,دوختن
+3,8,shed,ریختن (اشک/پوست)؛ سقف
+3,8,thread,نخ
+3,8,trim,هرس کردن، کوتاه کردن
+3,8,upwards,به سمت بالا
+3,9,ally,متحد
+3,9,boast,لاف زدن
+3,9,bounce,جهیدن، بالا پریدن
+3,9,bully,قلدر
+3,9,carbohydrate,کربوهیدرات
+3,9,crawl,خزیدن
+3,9,defeat,شکست دادن
+3,9,dial,شماره‌گیری کردن
+3,9,dominant,غالب
+3,9,entire,تمام، کل
+3,9,mercy,رحم، بخشش
+3,9,nod,سر تکان دادن
+3,9,opponent,رقیب، مخالف
+3,9,quarrel,دعوا
+3,9,rival,رقیب
+3,9,sore,دردناک
+3,9,sting,نیش زدن
+3,9,strain,فشار، کشیدگی
+3,9,torture,شکنجه
+3,9,wrestle,کشتی گرفتن
+3,10,absence,غیبت
+3,10,aloud,بلند (با صدای بلند)
+3,10,bald,کچل
+3,10,blanket,پتو
+3,10,creep,خزیدن، یواشکی رفتن
+3,10,divorce,طلاق
+3,10,imitate,تقلید کردن
+3,10,infant,نوزاد
+3,10,kidnap,آدم‌ربایی کردن
+3,10,nap,چرت کوتاه
+3,10,nowhere,هیچ‌جا
+3,10,pat,نوازش کردن، ضربه آرام زدن
+3,10,relief,آسودگی، تسکین
+3,10,reproduce,تکثیر کردن، بازتولید کردن
+3,10,rhyme,قافیه
+3,10,suck,مکیدن
+3,10,urgent,فوری
+3,10,vanish,ناپدید شدن
+3,10,wagon,واگن، گاری
+3,10,wrinkle,چروک
+3,11,architecture,معماری
+3,11,basket,سبد
+3,11,bloom,شکوفه دادن
+3,11,canoe,قایق کوچک
+3,11,carpet,فرش
+3,11,cousin,پسرعمو/دخترعمو
+3,11,desk,میز تحریر
+3,11,gallery,نگارخانه، گالری
+3,11,guest,مهمان
+3,11,host,میزبان
+3,11,July,ماه ژوئیه
+3,11,modern,مدرن
+3,11,museum,موزه
+3,11,pink,صورتی
+3,11,plane,هواپیما؛ سطح
+3,11,refrigerator,یخچال
+3,11,temperature,دما
+3,11,theater,تئاتر
+3,11,upper,بالایی
+3,11,welcome,خوشامد گفتن
+3,12,anticipate,پیش‌بینی کردن، انتظار داشتن
+3,12,barrel,بشکه
+3,12,beam,پرتو، تیرک
+3,12,casual,غیررسمی، اتفاقی
+3,12,caution,احتیاط
+3,12,contrary,مخالف، برعکس
+3,12,deliberate,عمدی؛ سنجیده
+3,12,dissolve,حل شدن
+3,12,explode,منفجر شدن
+3,12,fasten,بستن، محکم کردن
+3,12,germ,میکروب
+3,12,kit,مجموعه ابزار
+3,12,puff,پف کردن، دمیدن
+3,12,rag,پارچه کهنه
+3,12,scatter,پراکنده کردن
+3,12,scent,بوی خوش، عطر
+3,12,steel,فولاد
+3,12,swift,سریع
+3,12,toss,پرتاب کردن
+3,12,triumph,پیروزی
+3,13,aboard,سوار (کشتی/هواپیما)
+3,13,bitter,تلخ
+3,13,bullet,گلوله
+3,13,devil,شیطان
+3,13,drift,رانده شدن، دور شدن
+3,13,enforce,اجرا کردن (قانون)
+3,13,fountain,فواره
+3,13,harbor,بندر
+3,13,inhabit,سکونت داشتن
+3,13,march,راهپیمایی کردن
+3,13,millionaire,میلیونر
+3,13,port,بندر
+3,13,sheriff,کلانتر
+3,13,startle,یکه دادن، ترساندن
+3,13,sweat,عرق
+3,13,trigger,ماشه؛ برانگیختن
+3,13,unify,متحد کردن
+3,13,vessel,کشتی؛ رگ؛ ظرف
+3,13,voyage,سفر دریایی
+3,13,worship,پرستش
+3,14,apprentice,شاگرد، کارآموز
+3,14,assure,اطمینان دادن
+3,14,bandage,باندپیچی؛ بانداژ
+3,14,bleed,خونریزی کردن
+3,14,bond,پیوند، اوراق قرضه
+3,14,chef,آشپز ماهر
+3,14,crown,تاج
+3,14,departure,عزیمت، خروج
+3,14,diligent,سخت‌کوش
+3,14,emperor,امپراتور
+3,14,fiber,الیاف
+3,14,horrible,وحشتناک
+3,14,impolite,بی‌ادب
+3,14,kneel,زانو زدن
+3,14,luxury,تجمل، لوکس
+3,14,massive,عظیم، سنگین
+3,14,panic,وحشت‌زدگی
+3,14,priority,اولویت
+3,14,robe,ردا، لباس بلند
+3,14,scold,سرزنش کردن
+3,15,affair,امر، ماجرا، رابطه
+3,15,assembly,گردهمایی، مونتاژ
+3,15,bless,برکت دادن
+3,15,cereal,غلات، کورن‌فلکس
+3,15,cheerful,شاداب، خوشحال
+3,15,diameter,قطر
+3,15,exploit,بهره‌برداری کردن؛ سوءاستفاده کردن
+3,15,famine,قحطی
+3,15,harvest,برداشت محصول
+3,15,merry,شاد
+3,15,nut,آجیل، مغز دانه
+3,15,pardon,بخشش؛ عفو
+3,15,pharaoh,فرعون
+3,15,ripe,رسیده
+3,15,roast,کباب کردن
+3,15,routine,روال، عادت روزمره
+3,15,scheme,طرح، نقشه
+3,15,slim,لاغر، باریک
+3,15,stove,اجاق
+3,15,theft,سرقت
+3,16,adolescent,نوجوان
+3,16,aptitude,استعداد، آمادگی
+3,16,complement,مکمل، تکمیل کردن
+3,16,hinder,مانع شدن
+3,16,journalism,روزنامه‌نگاری
+3,16,jury,هیئت منصفه
+3,16,justice,عدالت
+3,16,liberty,آزادی
+3,16,literary,ادبی
+3,16,pharmacy,داروخانه
+3,16,pill,قرص
+3,16,presume,فرض کردن
+3,16,privacy,حریم خصوصی
+3,16,punishment,مجازات
+3,16,sensible,معقول، عاقلانه
+3,16,slice,برش، تکه
+3,16,sorrow,غم
+3,16,straw,نی، کاه
+3,16,swell,ورم کردن، متورم شدن
+3,16,tidy,مرتب
+3,17,affection,محبت
+3,17,agency,آژانس، سازمان
+3,17,ash,خاکستر
+3,17,confine,محدود کردن، حبس کردن
+3,17,dismiss,اخراج کردن، رد کردن
+3,17,erupt,فوران کردن
+3,17,fate,سرنوشت
+3,17,lava,گدازه
+3,17,miserable,بدبخت، نگون‌بخت
+3,17,navigate,مسیریابی کردن، هدایت کردن
+3,17,originate,سرچشمه گرفتن
+3,17,remainder,باقی‌مانده
+3,17,retrieve,بازیابی کردن
+3,17,shallow,کم‌عمق، سطحی
+3,17,slope,شیب، دامنه
+3,17,span,دهانه، بازه
+3,17,superstition,خرافات
+3,17,sympathy,همدردی
+3,17,vibrate,لرزیدن، ارتعاش داشتن
+3,17,wander,پرسه زدن
+3,18,armor,زره
+3,18,blaze,شعله، آتش بزرگ
+3,18,boom,رونق؛ صدای مهیب
+3,18,cliff,صخره، پرتگاه
+3,18,flame,شعله
+3,18,independence,استقلال
+3,18,invasion,تهاجم
+3,18,knight,شوالیه
+3,18,lightning,صاعقه، آذرخش
+3,18,rebel,شورشی؛ سرکشی کردن
+3,18,retreat,عقب‌نشینی؛ پناهگاه
+3,18,revolution,انقلاب
+3,18,spear,نیزه
+3,18,steep,شیب‌دار، تند
+3,18,summit,قله، اجلاس
+3,18,thunder,رعد
+3,18,troops,نیروهای نظامی
+3,18,warrior,جنگجو
+3,18,withdraw,عقب کشیدن، برداشت کردن
+3,18,yield,محصول دادن؛ تسلیم شدن
+3,19,bench,نیمکت
+3,19,daisy,گل بابونه
+3,19,dispute,اختلاف، مناقشه
+3,19,empty,خالی
+3,19,horror,وحشت
+3,19,incident,حادثه
+3,19,mist,مه کم‌پشت
+3,19,object,اعتراض کردن؛ شیء
+3,19,orphan,یتیم
+3,19,plot,توطئه، طرح داستان
+3,19,pregnant,باردار
+3,19,rage,خشم شدید
+3,19,revenge,انتقام
+3,19,shame,شرم
+3,19,sigh,آه کشیدن
+3,19,sneak,یواشکی رفتن
+3,19,spare,اضافی؛ دریغ کردن
+3,19,stem,ساقه
+3,19,supper,شام
+3,19,tender,مهربان؛ نرم
+3,20,beneath,زیر، پایین
+3,20,cub,توله (خرس، شیر)
+3,20,dawn,سپیده‌دم
+3,20,dissatisfied,ناراضی
+3,20,ease,آسانی؛ تسکین دادن
+3,20,evident,آشکار
+3,20,hail,تگرگ؛ درود فرستادن
+3,20,howl,زوزه کشیدن
+3,20,leap,جهش کردن
+3,20,magnificent,باشکوه
+3,20,necessity,ضرورت
+3,20,outcome,نتیجه، پیامد
+3,20,pile,توده، انبوه
+3,20,profound,عمیق
+3,20,seize,چنگ زدن، تصرف کردن
+3,20,squeeze,فشردن
+3,20,supreme,برترین، عالی‌ترین
+3,20,terrific,عالی؛ بسیار شدید
+3,20,trait,ویژگی (شخصیتی)
+3,20,vital,حیاتی
+3,21,attack,حمله
+3,21,breast,سینه
+3,21,cancer,سرطان
+3,21,cancerous,سرطانی
+3,21,cell,سلول
+3,21,cigarette,سیگار
+3,21,code,رمز، قانون
+3,21,cure,درمان
+3,21,destruction,تخریب
+3,21,DNA,دی‌ان‌ای
+3,21,extensive,گسترده
+3,21,female,مؤنث، زن
+3,21,furthermore,علاوه بر این
+3,21,gene,ژن
+3,21,inherit,ارث بردن
+3,21,link,پیوند، ارتباط
+3,21,male,مذکر، مرد
+3,21,population,جمعیت
+3,21,result,نتیجه
+3,21,sugar,شکر
+3,22,accommodate,جا دادن، سازگار کردن
+3,22,circus,سیرک
+3,22,coincide,همزمان شدن، منطبق شدن
+3,22,commission,کمیسیون، مأموریت
+3,22,dose,دوز، مقدار دارو
+3,22,dye,رنگ کردن؛ رنگ‌دانه
+3,22,extent,حد، وسعت
+3,22,gender,جنسیت
+3,22,headline,تیتر خبر
+3,22,informal,غیررسمی
+3,22,inquire,پرس‌وجو کردن
+3,22,messenger,پیام‌رسان
+3,22,peer,همتا؛ خیره شدن
+3,22,portrait,پرتره
+3,22,pose,ژست؛ مطرح کردن
+3,22,ranch,مزرعه دام‌پروری
+3,22,steer,هدایت کردن (فرمان)
+3,22,stripe,راه‌راه، نوار
+3,22,tame,اهلی؛ رام کردن
+3,22,tempt,وسوسه کردن
+3,23,ban,ممنوع کردن
+3,23,cautious,محتاط
+3,23,confess,اعتراف کردن
+3,23,cottage,کلبه
+3,23,daytime,روز، ساعات روز
+3,23,desperate,ناامید، مستأصل
+3,23,exhausting,طاقت‌فرسا
+3,23,fade,محو شدن
+3,23,fierce,خشن، شدید
+3,23,gamble,قمار کردن
+3,23,lawn,چمن
+3,23,mow,درو کردن، چمن زدن
+3,23,outlaw,یاغی؛ غیرقانونی اعلام کردن
+3,23,prospect,چشم‌انداز، احتمال
+3,23,purse,کیف پول زنانه
+3,23,rod,میله
+3,23,seldom,به‌ندرت
+3,23,shave,تراشیدن
+3,23,terrified,وحشت‌زده
+3,23,wizard,جادوگر
+3,24,abroad,خارج از کشور
+3,24,airline,شرکت هواپیمایی
+3,24,audience,مخاطبان، تماشاگران
+3,24,bargain,چانه‌زنی؛ معامله ارزان
+3,24,brief,کوتاه، مختصر
+3,24,currency,ارز، پول رایج
+3,24,data,داده‌ها
+3,24,domestic,داخلی، خانگی
+3,24,draft,پیش‌نویس؛ جریان هوا
+3,24,gather,جمع کردن، گرد آمدن
+3,24,hobby,سرگرمی، علاقه شخصی
+3,24,income,درآمد
+3,24,jet,جت، هواپیمای جت
+3,24,maximum,حداکثر
+3,24,official,رسمی؛ مقام رسمی
+3,24,recommend,توصیه کردن
+3,24,refer,ارجاع دادن، اشاره کردن
+3,24,remote,دورافتاده؛ کنترل از راه دور
+3,24,sleepless,بی‌خواب
+3,24,volume,حجم، جلد کتاب
+3,25,circulate,گردش کردن
+3,25,consequent,ناشی از، متعاقب
+3,25,derive,مشتق شدن، به دست آوردن
+3,25,drown,غرق شدن
+3,25,dynasty,سلسله (پادشاهی)
+3,25,fraction,کسر، بخش کوچک
+3,25,frost,یخبندان
+3,25,illusion,توهم، خیال
+3,25,invade,حمله کردن، تهاجم کردن
+3,25,lieutenant,ستوان
+3,25,marine,دریایی
+3,25,merit,شایستگی، ارزش
+3,25,navy,نیروی دریایی
+3,25,polar,قطبی
+3,25,ray,پرتو
+3,25,resign,استعفا دادن
+3,25,suicide,خودکشی
+3,25,tremble,لرزیدن
+3,25,underlying,زیربنایی، نهفته
+3,25,via,از طریق
+3,26,alter,تغییر دادن
+3,26,aside,کنار
+3,26,autumn,پاییز
+3,26,blend,مخلوط کردن
+3,26,collapse,فروریختن
+3,26,crush,له کردن
+3,26,curve,منحنی، پیچ
+3,26,disgusting,نفرت‌انگیز
+3,26,drain,تخلیه کردن؛ لوله فاضلاب
+3,26,embrace,در آغوش گرفتن
+3,26,envy,حسادت
+3,26,fireworks,آتش‌بازی
+3,26,flour,آرد
+3,26,fuse,ذوب کردن، فیوز
+3,26,ginger,زنجبیل
+3,26,jealous,حسود
+3,26,paste,چسب؛ خمیر
+3,26,receipt,رسید
+3,26,wipe,پاک کردن
+3,26,wire,سیم
+3,27,acknowledge,پذیرفتن، اذعان کردن
+3,27,ambassador,سفیر
+3,27,blonde,بور (مو)
+3,27,conquer,فتح کردن
+3,27,drag,کشیدن (روی زمین)
+3,27,exaggerate,اغراق کردن
+3,27,heritage,میراث
+3,27,insult,توهین کردن
+3,27,meanwhile,در این میان
+3,27,necklace,گردنبند
+3,27,noble,نجیب، اشرافی
+3,27,precious,گرانبها
+3,27,prejudice,پیش‌داوری
+3,27,rumor,شایعه
+3,27,sin,گناه
+3,27,spectacle,منظره، نمایش
+3,27,stack,توده، پشته
+3,27,suspicious,مشکوک
+3,27,tin,حلبی، قلع
+3,27,vase,گلدان
+3,28,ache,درد (مداوم)
+3,28,arctic,قطبی، شمالگان
+3,28,canal,کانال، آبراه
+3,28,chemist,شیمی‌دان، داروساز
+3,28,chill,سرما؛ خنک کردن
+3,28,congress,کنگره
+3,28,descend,پایین آمدن
+3,28,diary,دفتر خاطرات
+3,28,grocer,بقال
+3,28,hesitate,تردید کردن
+3,28,institution,نهاد، مؤسسه
+3,28,jog,دویدن آهسته
+3,28,merchant,بازرگان
+3,28,poke,سوراخ کردن، سَقَلمه زدن
+3,28,postpone,به تعویق انداختن
+3,28,splash,پاشیدن
+3,28,stubborn,لجباز
+3,28,suburb,حومه شهر
+3,28,tide,جزر و مد
+3,28,tragedy,تراژدی، فاجعه
+3,29,bomb,بمب
+3,29,certificate,گواهی‌نامه
+3,29,circumstance,شرایط، وضعیت
+3,29,coffin,تابوت
+3,29,cope,کنار آمدن، از پس برآمدن
+3,29,criticism,انتقاد
+3,29,devastate,ویران کردن
+3,29,frown,اخم کردن
+3,29,gaze,خیره شدن
+3,29,glance,نگاه گذرا
+3,29,grief,اندوه، سوگ
+3,29,groom,داماد؛ آراستن
+3,29,license,مجوز، گواهینامه
+3,29,microscope,میکروسکوپ
+3,29,nuclear,هسته‌ای
+3,29,portray,به تصویر کشیدن
+3,29,rotate,چرخیدن
+3,29,souvenir,سوغات، یادگاری
+3,29,submarine,زیردریایی
+3,29,trace,ردپا؛ ردیابی کردن
+3,30,coastline,خط ساحلی
+3,30,deter,بازداشتن، منصرف کردن
+3,30,devise,طراحی کردن، ابداع کردن
+3,30,distance,فاصله
+3,30,expertise,تخصص
+3,30,fracture,شکستگی
+3,30,headache,سردرد
+3,30,implement,اجرا کردن؛ ابزار
+3,30,insight,بینش
+3,30,limb,اندام، شاخه درخت
+3,30,might,ممکن بود؛ قدرت
+3,30,optimism,خوش‌بینی
+3,30,proficient,ماهر، مسلط
+3,30,raft,کلک، قایق پارویی
+3,30,ridge,خط‌الرأس، پشته
+3,30,shoulder,شانه
+3,30,shove,هل دادن
+3,30,spouse,همسر
+3,30,thrust,هل دادن، فرو کردن
+3,30,tolerate,تحمل کردن
+4,1,accountable,پاسخگو
+4,1,addictive,اعتیادآور
+4,1,agenda,دستور کار
+4,1,coin,سکه
+4,1,correlate,همبستگی داشتن
+4,1,depression,افسردگی؛ رکود
+4,1,digital,دیجیتال
+4,1,importance,اهمیت
+4,1,keyboard,صفحه‌کلید
+4,1,loneliness,تنهایی
+4,1,media,رسانه
+4,1,platform,سکو، بستر
+4,1,poor,فقیر
+4,1,presence,حضور
+4,1,subject,موضوع، درس
+4,1,surge,افزایش ناگهانی، موج
+4,1,survey,نظرسنجی، پیمایش
+4,1,target,هدف
+4,1,trend,روند، گرایش
+4,1,validate,اعتبارسنجی کردن، تأیید کردن
+4,2,carbon,کربن
+4,2,carbon dioxide,دی‌اکسید کربن
+4,2,dust,گرد و غبار
+4,2,emit,منتشر کردن، ساطع کردن
+4,2,enable,توانا ساختن، امکان دادن
+4,2,grind,آسیاب کردن
+4,2,heal,بهبود یافتن، درمان کردن
+4,2,integrate,یکپارچه کردن
+4,2,leading,پیشرو، اصلی
+4,2,moreover,علاوه بر این
+4,2,object,هدف؛ شیء
+4,2,pollutant,آلاینده
+4,2,powder,پودر
+4,2,prompt,سریع؛ ترغیب کردن
+4,2,reject,رد کردن
+4,2,skeptic,شکاک
+4,2,substance,ماده
+4,2,substantially,به‌طور قابل توجه
+4,2,ton,تن
+4,2,transport,حمل‌ونقل
+4,3,align,هم‌راستا کردن
+4,3,authority,اقتدار، مرجع
+4,3,barn,انبار کشاورزی
+4,3,betray,خیانت کردن
+4,3,Bible,کتاب مقدس
+4,3,Catholic,کاتولیک
+4,3,cooperate,همکاری کردن
+4,3,detain,بازداشت کردن
+4,3,exceptional,استثنایی
+4,3,exit,خروج
+4,3,flee,گریختن
+4,3,network,شبکه
+4,3,outrage,خشم، رسوایی
+4,3,parish,محله کلیسا
+4,3,passage,گذرگاه، قطعه (متن)
+4,3,pastor,کشیش
+4,3,patrol,گشت‌زنی
+4,3,raid,یورش
+4,3,rail,ریل، نرده
+4,3,tunnel,تونل
+4,4,comfortable,راحت
+4,4,education,آموزش
+4,4,encouragement,تشویق
+4,4,endorse,تأیید کردن، حمایت کردن
+4,4,equal,برابر
+4,4,face,چهره؛ روبه‌رو شدن
+4,4,field,زمین، رشته، حوزه
+4,4,foster,پرورش دادن، حمایت کردن
+4,4,guidance,راهنمایی
+4,4,hold,نگه داشتن
+4,4,inclusion,شمول، گنجاندن
+4,4,inspire,الهام بخشیدن
+4,4,mere,صرف، فقط
+4,4,position,موقعیت، سمت
+4,4,power,قدرت
+4,4,responsibility,مسئولیت
+4,4,soar,اوج گرفتن
+4,4,tool,ابزار
+4,4,vocal,صوتی؛ پرصدا
+4,4,workplace,محل کار
+4,5,academic,دانشگاهی، آکادمیک
+4,5,acceptance,پذیرش
+4,5,array,آرایه، مجموعه منظم
+4,5,blur,مبهم کردن، تار کردن
+4,5,café,کافه
+4,5,canvas,بوم نقاشی؛ کرباس
+4,5,cinema,سینما
+4,5,class,کلاس، طبقه
+4,5,distinctive,متمایز، ویژه
+4,5,key,کلید؛ کلیدی
+4,5,movement,جنبش، حرکت
+4,5,practice,تمرین؛ عمل
+4,5,realistic,واقع‌بینانه
+4,5,reflection,انعکاس، تأمل
+4,5,rule,قانون
+4,5,stroke,سکته؛ نوازش
+4,5,sunlight,نور خورشید
+4,5,traditional,سنتی
+4,5,unlike,بر خلاف
+4,5,width,عرض، پهنا
+4,6,anthem,سرود
+4,6,beyond,فراتر از
+4,6,determination,عزم، اراده
+4,6,fighting,جنگ، درگیری
+4,6,joint,مفصل؛ مشترک
+4,6,landing,فرود
+4,6,mark,علامت؛ نمره
+4,6,mobilize,بسیج کردن
+4,6,nation,ملت
+4,6,originally,در اصل
+4,6,outbreak,شیوع، بروز ناگهانی
+4,6,pray,دعا کردن
+4,6,prisoner,زندانی
+4,6,sacrifice,فداکاری، قربانی کردن
+4,6,silence,سکوت
+4,6,thus,بنابراین
+4,6,tribute,ادای احترام
+4,6,victory,پیروزی
+4,6,wild,وحشی
+4,6,wound,زخم
+4,7,assimilate,جذب کردن، همسان‌سازی کردن
+4,7,attempt,تلاش کردن
+4,7,case,مورد، پرونده
+4,7,cease,متوقف شدن
+4,7,danger,خطر
+4,7,devastating,ویرانگر
+4,7,diversity,تنوع
+4,7,earthquake,زلزله
+4,7,endangered,در معرض خطر
+4,7,extinction,انقراض
+4,7,forever,برای همیشه
+4,7,generally,معمولاً، به‌طور کلی
+4,7,genocide,نسل‌کشی
+4,7,hit,ضربه زدن
+4,7,lose,از دست دادن، باختن
+4,7,native,بومی
+4,7,percent,درصد
+4,7,reason,دلیل
+4,7,reference,ارجاع، مرجع
+4,7,urban,شهری
+4,8,burn,سوختن، سوزاندن
+4,8,check,بررسی کردن
+4,8,coconut,نارگیل
+4,8,epilepsy,صرع
+4,8,fat,چربی؛ چاق
+4,8,gain,به دست آوردن
+4,8,glucose,گلوکز
+4,8,high,بلند، زیاد
+4,8,keep,نگه داشتن
+4,8,known,شناخته‌شده
+4,8,liver,کبد
+4,8,low,پایین، کم
+4,8,management,مدیریت
+4,8,metabolic,متابولیک
+4,8,oil,روغن، نفت
+4,8,olive,زیتون
+4,8,performance,اجرا، عملکرد
+4,8,powerful,قدرتمند
+4,8,starch,نشاسته
+4,8,summary,خلاصه
+4,9,analytic,تحلیلی
+4,9,area,منطقه، حوزه
+4,9,bachelor,مجرد؛ کارشناسی
+4,9,cognitive,شناختی
+4,9,collision,برخورد، تصادم
+4,9,competent,توانمند، شایسته
+4,9,diploma,دیپلم، مدرک
+4,9,excel,برتری یافتن
+4,9,geology,زمین‌شناسی
+4,9,integral,جدایی‌ناپذیر، اساسی
+4,9,intellect,عقل، خرد
+4,9,job,شغل
+4,9,keen,مشتاق، تیز
+4,9,minimum,حداقل
+4,9,psychology,روان‌شناسی
+4,9,radioactive,رادیواکتیو
+4,9,relativity,نسبیت
+4,9,sociology,جامعه‌شناسی
+4,9,theoretical,نظری
+4,9,weak,ضعیف
+4,10,administrator,مدیر، سرپرست
+4,10,affluent,مرفه، ثروتمند
+4,10,audit,حسابرسی
+4,10,automate,خودکار کردن
+4,10,bribe,رشوه
+4,10,corrupt,فاسد
+4,10,dispose,دور انداختن، مرتب کردن
+4,10,headquarters,دفتر مرکزی
+4,10,incentive,انگیزه، مشوق
+4,10,infrastructure,زیرساخت
+4,10,legislate,قانون وضع کردن
+4,10,legitimate,قانونی، مشروع
+4,10,manipulate,دستکاری کردن
+4,10,merchandise,کالا
+4,10,retail,خرده‌فروشی
+4,10,revenue,درآمد
+4,10,rubbish,زباله، مزخرف
+4,10,subsidy,یارانه
+4,10,transaction,تراکنش، معامله
+4,10,violate,نقض کردن
+4,11,assess,ارزیابی کردن
+4,11,astonish,شگفت‌زده کردن
+4,11,commence,آغاز شدن
+4,11,essence,ذات، جوهر
+4,11,extract,استخراج کردن
+4,11,fabulous,افسانه‌ای، عالی
+4,11,haste,عجله
+4,11,impulse,تکانه، انگیزه ناگهانی
+4,11,inhibit,بازداشتن، مهار کردن
+4,11,latter,دومی، اخیر
+4,11,molecule,مولکول
+4,11,ongoing,در حال انجام
+4,11,precise,دقیق
+4,11,proximity,مجاورت، نزدیکی
+4,11,publicity,تبلیغات
+4,11,remedy,درمان، چاره
+4,11,significance,اهمیت، معنا
+4,11,subsequent,بعدی، متعاقب
+4,11,synthetic,مصنوعی
+4,11,terminal,پایانه؛ لاعلاج
+4,12,acute,حاد، شدید
+4,12,aggression,پرخاشگری، تجاوز
+4,12,biography,زندگی‌نامه
+4,12,boost,تقویت کردن، افزایش دادن
+4,12,clap,دست زدن
+4,12,classical,کلاسیک
+4,12,compel,مجبور کردن
+4,12,creation,آفرینش، خلق
+4,12,dominance,تسلط، برتری
+4,12,gorgeous,بسیار زیبا
+4,12,inevitable,اجتناب‌ناپذیر
+4,12,legacy,میراث
+4,12,masterpiece,شاهکار
+4,12,multiple,چندگانه
+4,12,narrate,روایت کردن
+4,12,notorious,بدنام
+4,12,overall,کلی، در مجموع
+4,12,partiality,جانبداری
+4,12,spontaneous,خودجوش
+4,12,virtue,فضیلت
+4,13,aspect,جنبه
+4,13,asset,دارایی، سرمایه
+4,13,assignment,تکلیف، مأموریت
+4,13,awareness,آگاهی
+4,13,bud,جوانه
+4,13,coordinate,هماهنگ کردن
+4,13,credit,اعتبار
+4,13,disprove,رد کردن، باطل کردن
+4,13,humanitarian,بشردوستانه
+4,13,hypothesis,فرضیه
+4,13,informative,آموزنده، آگاهی‌بخش
+4,13,optic,بینایی، نوری
+4,13,premise,مقدمه، فرض
+4,13,rack,قفسه، جالباسی
+4,13,Renaissance,رنسانس
+4,13,spatial,فضایی
+4,13,specify,مشخص کردن
+4,13,tie,گره زدن؛ کراوات
+4,13,undertake,بر عهده گرفتن
+4,13,wax,موم
+4,14,addict,معتاد
+4,14,archeological,باستان‌شناختی
+4,14,archeology,باستان‌شناسی
+4,14,brainstorm,طوفان فکری
+4,14,budget,بودجه
+4,14,chaotic,آشفته
+4,14,cite,نقل کردن، ارجاع دادن
+4,14,correspond,مطابقت داشتن؛ مکاتبه کردن
+4,14,courtyard,حیاط
+4,14,estate,املاک، دارایی
+4,14,fraud,کلاهبرداری
+4,14,hydrogen,هیدروژن
+4,14,integrity,درستکاری، یکپارچگی
+4,14,outlook,دورنما، دیدگاه
+4,14,parachute,چتر نجات
+4,14,prehistoric,ماقبل تاریخ
+4,14,proponent,طرفدار
+4,14,refine,تصفیه کردن، بهبود دادن
+4,14,restrict,محدود کردن
+4,14,team,تیم
+4,15,aggregate,مجموع؛ گردآوری کردن
+4,15,antibiotic,آنتی‌بیوتیک
+4,15,circuit,مدار
+4,15,complement,مکمل
+4,15,compress,فشرده کردن
+4,15,database,پایگاه داده
+4,15,equivalent,معادل
+4,15,immune,ایمن
+4,15,input,ورودی
+4,15,intimate,صمیمی
+4,15,magnet,آهنربا
+4,15,metabolism,سوخت‌وساز بدن
+4,15,microchip,ریزتراشه
+4,15,phase,مرحله
+4,15,pinch,نیشگون گرفتن
+4,15,prevalent,رایج، شایع
+4,15,quantum,کوانتوم
+4,15,ratio,نسبت
+4,15,spiral,مارپیچ
+4,15,viral,ویروسی
+4,16,acid,اسید
+4,16,administration,اداره، مدیریت
+4,16,administrative,اداری
+4,16,biotechnology,زیست‌فناوری
+4,16,cholesterol,کلسترول
+4,16,coalition,ائتلاف
+4,16,deceptive,فریبنده
+4,16,diabetes,دیابت
+4,16,eliminate,حذف کردن
+4,16,erosion,فرسایش
+4,16,ethics,اخلاق
+4,16,explicit,صریح
+4,16,framework,چارچوب
+4,16,manufacture,تولید کردن، ساختن
+4,16,mechanism,سازوکار
+4,16,minimize,به حداقل رساندن
+4,16,nectar,شهد
+4,16,notion,تصور، مفهوم
+4,16,regime,رژیم (حکومتی)
+4,16,straightforward,سرراست، ساده
+4,17,bankrupt,ورشکسته
+4,17,conform,مطابقت داشتن
+4,17,employ,استخدام کردن
+4,17,expel,اخراج کردن
+4,17,extension,تمدید، گسترش
+4,17,forthcoming,آینده، در راه
+4,17,furnish,مبله کردن، تأمین کردن
+4,17,hygiene,بهداشت
+4,17,hygienic,بهداشتی
+4,17,landlord,صاحبخانه
+4,17,lease,اجاره‌نامه؛ اجاره دادن
+4,17,mandatory,اجباری
+4,17,mend,تعمیر کردن، ترمیم کردن
+4,17,mortgage,وام مسکن، رهن
+4,17,personnel,کارکنان
+4,17,plumbing,لوله‌کشی
+4,17,quote,نقل‌قول کردن
+4,17,tenant,مستأجر
+4,17,utility,سودمندی؛ خدمات عمومی
+4,17,whereby,که به وسیله آن
+4,18,adapt,سازگار شدن، تطبیق دادن
+4,18,biological,زیستی
+4,18,cellular,سلولی
+4,18,dynamic,پویا
+4,18,fantasy,خیال‌پردازی، فانتزی
+4,18,heredity,وراثت
+4,18,internal,داخلی
+4,18,minimal,حداقلی
+4,18,pioneer,پیشگام
+4,18,prescribe,تجویز کردن
+4,18,respective,مربوطه
+4,18,rigid,سفت، انعطاف‌ناپذیر
+4,18,sequence,ترتیب، توالی
+4,18,similar,مشابه
+4,18,substitute,جایگزین
+4,18,surgeon,جراح
+4,18,therapy,درمان
+4,18,transfer,انتقال دادن
+4,18,transition,گذار، انتقال
+4,18,transplant,پیوند زدن
+4,19,astrology,طالع‌بینی
+4,19,couple,زوج
+4,19,deviate,منحرف شدن
+4,19,differentiate,تمایز قائل شدن
+4,19,disrupt,مختل کردن
+4,19,equation,معادله
+4,19,err,اشتباه کردن
+4,19,erroneous,نادرست، اشتباه
+4,19,frantic,دیوانه‌وار، پریشان
+4,19,improvise,بداهه‌سازی کردن
+4,19,inadvertent,سهوی، ناخواسته
+4,19,latitude,عرض جغرافیایی
+4,19,mariner,ملوان
+4,19,multitude,انبوه، تعداد زیاد
+4,19,nuisance,مزاحمت، دردسر
+4,19,permanence,دوام، ثبات
+4,19,revolve,چرخیدن
+4,19,soothe,آرام کردن
+4,19,stranded,سرگردان، گرفتار
+4,19,technique,تکنیک، روش
+4,20,absurd,پوچ، مضحک
+4,20,aristocracy,اشراف‌سالاری
+4,20,aristocrat,اشراف‌زاده
+4,20,attire,لباس، پوشش
+4,20,craze,مد زودگذر، شیفتگی
+4,20,denote,نشان دادن، دلالت کردن
+4,20,enlarge,بزرگ کردن
+4,20,excess,زیاده‌روی، مازاد
+4,20,feminine,زنانه
+4,20,hierarchy,سلسله‌مراتب
+4,20,pad,پد، لایه محافظ
+4,20,partner,شریک
+4,20,predominant,غالب
+4,20,protocol,پروتکل، آیین‌نامه
+4,20,reputable,معتبر، خوشنام
+4,20,signify,نشان دادن، دلالت داشتن
+4,20,strap,بند، تسمه
+4,20,style,سبک
+4,20,tangle,گره، درهم‌تنیدگی
+4,20,vanity,خودستایی، غرور
+4,21,ashore,به ساحل
+4,21,contradict,مغایرت داشتن، تناقض گفتن
+4,21,counterpart,همتا
+4,21,devoid,عاری از
+4,21,diverge,منحرف شدن، واگرا شدن
+4,21,embryo,جنین
+4,21,finally,سرانجام
+4,21,gazette,روزنامه رسمی
+4,21,homogeneous,همگن
+4,21,individual,فرد؛ فردی
+4,21,major,عمده؛ رشته اصلی
+4,21,obstruct,مانع شدن
+4,21,plunge,شیرجه رفتن، سقوط کردن
+4,21,prolong,طولانی کردن
+4,21,publicize,تبلیغ کردن، علنی کردن
+4,21,surplus,مازاد
+4,21,survive,زنده ماندن
+4,21,theorize,نظریه‌پردازی کردن
+4,21,verify,تأیید کردن، راستی‌آزمایی کردن
+4,21,vigorous,پرانرژی، نیرومند
+4,22,altar,محراب، قربانگاه
+4,22,arthritis,آرتریت، التهاب مفاصل
+4,22,botany,گیاه‌شناسی
+4,22,credible,معتبر، باورپذیر
+4,22,deceased,درگذشته
+4,22,deception,فریب
+4,22,document,سند
+4,22,dung,سرگین، کود حیوانی
+4,22,dusk,غروب، گرگ‌ومیش
+4,22,gratify,خشنود کردن
+4,22,hone,تیز کردن، تقویت کردن
+4,22,interpret,تفسیر کردن
+4,22,motive,انگیزه
+4,22,pneumonia,ذات‌الریه
+4,22,psychic,روانی؛ غیب‌بین
+4,22,psychotic,روان‌پریش
+4,22,scope,دامنه، حیطه
+4,22,sinister,شوم، شرورانه
+4,22,strife,کشمکش، نزاع
+4,22,text,متن
+4,23,artery,سرخرگ
+4,23,deterioration,وخامت، زوال
+4,23,elusive,گریزان، دست‌نیافتنی
+4,23,ensure,اطمینان حاصل کردن
+4,23,induce,القا کردن، باعث شدن
+4,23,inseparable,جدایی‌ناپذیر
+4,23,invalid,نامعتبر
+4,23,magnify,بزرگ‌نمایی کردن
+4,23,mainstream,جریان اصلی
+4,23,microbe,میکروب
+4,23,minor,جزئی، کم‌اهمیت
+4,23,negligible,ناچیز
+4,23,paralysis,فلج
+4,23,pest,آفت
+4,23,prevail,غالب شدن، رواج داشتن
+4,23,pursuit,پیگیری، تعقیب
+4,23,rupture,پارگی، گسیختگی
+4,23,savage,وحشی
+4,23,stun,مبهوت کردن
+4,23,susceptible,مستعد، آسیب‌پذیر
+4,24,advocate,طرفدار؛ حمایت کردن
+4,24,albeit,هرچند، گرچه
+4,24,authorize,اجازه دادن، مجاز کردن
+4,24,civilian,غیرنظامی
+4,24,commodity,کالا
+4,24,communicate,ارتباط برقرار کردن
+4,24,conquest,فتح
+4,24,disclose,افشا کردن
+4,24,dynamics,پویایی‌ها، دینامیک
+4,24,enroll,ثبت‌نام کردن
+4,24,envious,حسود
+4,24,festive,جشن‌گونه، شاد
+4,24,indicate,نشان دادن
+4,24,lentil,عدس
+4,24,marshal,سازمان‌دهی کردن؛ مارشال
+4,24,mood,حال‌وهوا، خلق
+4,24,morale,روحیه
+4,24,prophecy,پیشگویی
+4,24,senate,سنا
+4,24,unrest,ناآرامی
+4,25,certify,تأیید کردن، گواهی دادن
+4,25,coherent,منسجم
+4,25,collaborate,همکاری کردن
+4,25,compile,گردآوری کردن
+4,25,curb,مهار کردن
+4,25,diagnose,تشخیص دادن (بیماری)
+4,25,enact,تصویب کردن، اجرا کردن
+4,25,federation,فدراسیون، اتحادیه
+4,25,gross,ناخالص؛ زشت
+4,25,humane,انسان‌دوستانه
+4,25,needy,نیازمند
+4,25,onset,شروع، آغاز
+4,25,pledge,تعهد، قول
+4,25,prohibit,ممنوع کردن
+4,25,render,ارائه دادن، تبدیل کردن
+4,25,smallpox,آبله
+4,25,transform,دگرگون کردن
+4,25,transmit,ارسال کردن
+4,25,vow,عهد، سوگند
+4,25,widespread,گسترده
+4,26,adhere,چسبیدن، پایبند بودن
+4,26,administer,اداره کردن، تجویز کردن
+4,26,compassionate,دلسوز
+4,26,contaminate,آلوده کردن
+4,26,deficiency,کمبود، نقص
+4,26,emphasis,تأکید
+4,26,epidemic,همه‌گیری
+4,26,hazard,خطر، مخاطره
+4,26,imperative,ضروری، حیاتی
+4,26,intestines,روده‌ها
+4,26,manifest,آشکار کردن
+4,26,overcrowded,پرجمعیت، شلوغ
+4,26,practitioner,متخصص، شاغل (در حرفه)
+4,26,provision,تأمین؛ شرط (قانونی)
+4,26,replenish,دوباره پر کردن
+4,26,reverse,معکوس کردن
+4,26,sterile,عقیم، استریل
+4,26,upgrade,ارتقا دادن
+4,26,viable,عملی، قابل دوام
+4,26,voluntary,داوطلبانه
+4,27,advent,ظهور، آغاز
+4,27,airway,مجرای تنفسی
+4,27,Almighty,قادر متعال
+4,27,cycle,چرخه
+4,27,definitive,قطعی، نهایی
+4,27,equate,برابر دانستن
+4,27,found,بنیان نهادن
+4,27,ideology,ایدئولوژی
+4,27,inhale,نفس کشیدن (به داخل)
+4,27,invoke,فراخواندن، استناد کردن
+4,27,lunar,ماه‌ی، قمری
+4,27,novelty,تازگی، نوآوری
+4,27,outmoded,منسوخ
+4,27,personalize,شخصی‌سازی کردن
+4,27,psychiatric,روان‌پزشکی
+4,27,psychiatry,روان‌پزشکی (رشته)
+4,27,reflex,بازتاب
+4,27,seizure,تشنج؛ توقیف
+4,27,session,جلسه
+4,27,utensil,ظرف، ابزار آشپزخانه
+4,28,allocate,اختصاص دادن
+4,28,appetizing,اشتهاآور
+4,28,assign,واگذار کردن، تعیین کردن
+4,28,cavity,حفره، پوسیدگی دندان
+4,28,clockwise,در جهت عقربه‌های ساعت
+4,28,concentric,هم‌مرکز
+4,28,courtesy,ادب، مهربانی
+4,28,crisp,ترد، شفاف
+4,28,discord,اختلاف، ناسازگاری
+4,28,generate,تولید کردن
+4,28,interchange,تبادل کردن
+4,28,item,قلم، مورد
+4,28,multicultural,چندفرهنگی
+4,28,omission,حذف، کوتاهی
+4,28,oversee,نظارت کردن
+4,28,pierce,سوراخ کردن
+4,28,select,انتخاب کردن
+4,28,structure,ساختار
+4,28,visual,دیداری، بصری
+4,28,wavy,موج‌دار
+4,29,conversion,تبدیل
+4,29,cram,چپاندن؛ شب امتحانی خواندن
+4,29,defer,به تعویق انداختن
+4,29,export,صادر کردن
+4,29,fume,بخار سمی؛ خشمگین شدن
+4,29,habitual,عادتی
+4,29,justify,توجیه کردن
+4,29,notwithstanding,با وجود
+4,29,output,خروجی، تولید
+4,29,overpopulation,ازدیاد جمعیت
+4,29,patent,حق ثبت اختراع
+4,29,penalize,جریمه کردن
+4,29,petroleum,نفت خام
+4,29,region,منطقه
+4,29,scrap,تکه، ضایعات
+4,29,sector,بخش، حوزه
+4,29,subscribe,مشترک شدن
+4,29,subsist,زنده ماندن، گذران کردن
+4,29,suspend,معلق کردن
+4,29,synthesis,ترکیب، سنتز
+4,30,acrobat,آکروبات‌باز
+4,30,advocacy,حمایت، طرفداری
+4,30,communal,اشتراکی، عمومی
+4,30,fluid,سیال، روان
+4,30,harmonize,هماهنگ کردن
+4,30,industrious,سخت‌کوش
+4,30,inventive,مبتکر
+4,30,Mandarin,زبان ماندارین
+4,30,metropolitan,کلان‌شهری
+4,30,mimic,تقلید کردن
+4,30,misguided,گمراه، نابجا
+4,30,rehearse,تمرین کردن (نمایش)
+4,30,resourceful,مدبر، چاره‌اندیش
+4,30,scorn,تحقیر، خوار شمردن
+4,30,sensory,حسی
+4,30,statute,قانون مصوب
+4,30,technical,فنی
+4,30,veteran,کهنه‌سرباز
+4,30,villain,شرور (داستان)
+4,30,vine,تاک، درخت انگور
