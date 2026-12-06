@@ -5,7 +5,7 @@ Stateless: everything is derived from START_DATE.
 Day d: learn the new words of day d, then review the groups learned
 1, 3, 7, 15 and 30 days ago (expanding-interval, Leitner-style schedule).
 """
-import csv, html, math, os, sys, time
+import csv, html, json, math, os, random, sys, time
 import arabic_reshaper
 from bidi.algorithm import get_display
 from PIL import Image, ImageDraw, ImageFont
@@ -18,8 +18,9 @@ TOKEN = os.environ.get("BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CHAT_ID", "")
 START_DATE = os.environ.get("START_DATE", "")
 TOTAL_DAYS = int(os.environ.get("TOTAL_DAYS", "50"))
-NEW_DAYS = int(os.environ.get("NEW_DAYS", "40"))
-OFFSETS = [1, 3, 7, 15, 30]
+NEW_DAYS = int(os.environ.get("NEW_DAYS", "25"))      # days with new words; the rest = review only
+MODE = os.environ.get("MODE", "morning")                  # morning = learn + review, evening = quiz
+OFFSETS = [1, 3, 7, 15, 30, 45]
 DRY = os.environ.get("DRY_RUN") == "1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEJAVU = "/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf"
@@ -94,6 +95,78 @@ def send_photo(path, caption):
         print("Telegram error", r.status_code, r.text)
         time.sleep(5)
     time.sleep(1.1)
+
+
+def send_album(paths, caption):
+    """Send several images as one Telegram album (max 10)."""
+    if DRY:
+        print("[ALBUM]", len(paths), "images |", caption.replace("\n", " / "), "\n" + "-" * 60)
+        return
+    media, files = [], {}
+    for i, p in enumerate(paths):
+        item = {"type": "photo", "media": f"attach://p{i}"}
+        if i == 0:
+            item.update(caption=caption, parse_mode="HTML")
+        media.append(item)
+        files[f"p{i}"] = open(p, "rb")
+    for _ in range(4):
+        for f in files.values():
+            f.seek(0)
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMediaGroup",
+                          data={"chat_id": CHAT_ID, "media": json.dumps(media)},
+                          files=files, timeout=120)
+        if r.status_code == 200:
+            break
+        print("Telegram error", r.status_code, r.text)
+        time.sleep(6)
+    time.sleep(1.5)
+
+
+def send_quiz(question, options, correct, explanation):
+    if DRY:
+        print("[QUIZ]", question, options, "->", options[correct])
+        return
+    for _ in range(3):
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPoll", json={
+            "chat_id": CHAT_ID, "question": question, "options": options, "type": "quiz",
+            "correct_option_id": correct, "explanation": explanation[:200], "is_anonymous": True},
+            timeout=30)
+        if r.status_code == 200:
+            break
+        print("Telegram error", r.status_code, r.text)
+        time.sleep(4)
+    time.sleep(1.2)
+
+
+def short(fa, n=55):
+    return fa if len(fa) <= n else fa[:n - 1] + "…"
+
+
+def run_quiz(day, words, today_new, reviews, n_q=10):
+    """Evening quiz (testing effect): immediate feedback on 10 questions."""
+    rng = random.Random(day)
+    pool_new = list(today_new)
+    pool_rev = [x for _, g in reviews for x in g]
+    rng.shuffle(pool_new)
+    rng.shuffle(pool_rev)
+    n_new = min(len(pool_new), 6 if pool_rev else n_q)
+    picks = pool_new[:n_new] + pool_rev[:n_q - n_new]
+    if len(picks) < n_q:
+        picks += pool_new[n_new:n_new + n_q - len(picks)]
+    if not picks:
+        return print("Nothing to quiz")
+    send(f"<b>🧠 Evening quiz — Day {day}</b>\n{len(picks)} questions · answer from memory")
+    all_fa = [fa for _, fa in words]
+    for w, fa in picks:
+        correct_txt = short(fa)
+        wrong = set()
+        while len(wrong) < 3:
+            c = short(rng.choice(all_fa))
+            if c != correct_txt:
+                wrong.add(c)
+        opts = list(wrong) + [correct_txt]
+        rng.shuffle(opts)
+        send_quiz(w, opts, opts.index(correct_txt), f"{w} = {fa}")
 
 
 def send_lines(header, lines, limit=3500):
@@ -222,16 +295,23 @@ def main():
     reviews = [(o, g) for o, g in reviews if g]
     n_rev = sum(len(g) for _, g in reviews)
 
+    if MODE == "evening":
+        return run_quiz(day, words, new, reviews)
+
     header = (f"<b>📘 Day {day} / {TOTAL_DAYS}</b>\nNew: {len(new)}   |   Review: {n_rev}"
-              f"\n≈ {round((len(new) * 10 + n_rev * 4) / 60)} min")
+              f"\n≈ {round((len(new) * 8 + n_rev * 3) / 60)} min")
     if new:
         dlabel = date_label(date.fromisoformat(START_DATE) + timedelta(days=day - 1))
-        parts = [new[k:k + 30] for k in range(0, len(new), 30)]
+        size = math.ceil(len(new) / math.ceil(len(new) / 30))   # equal-sized cards (<= 30 words)
+        parts = [new[k:k + size] for k in range(0, len(new), size)]
+        paths = []
         for n, chunk in enumerate(parts, 1):
             out = f"/tmp/card_day{day}_{n}.png"
             lab = f"New words  ·  part {n}/{len(parts)}" if len(parts) > 1 else None
             new_words_card(day, TOTAL_DAYS, chunk, dlabel, out, lab)
-            send_photo(out, header if n == 1 else "")
+            paths.append(out)
+        for k in range(0, len(paths), 10):
+            send_album(paths[k:k + 10], header if k == 0 else "")
     else:
         send(header)
 
@@ -243,4 +323,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
