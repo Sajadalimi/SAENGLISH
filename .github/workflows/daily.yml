@@ -1,11 +1,15 @@
 name: daily-vocab
 on:
   schedule:
-    - cron: "30 3 * * *"        # 07:00 Tehran time (UTC+3:30)
+    - cron: "30 3 * * *"        # 07:00 Tehran: new words + review
+    - cron: "30 15 * * *"       # 19:00 Tehran: evening quiz
   workflow_dispatch:
     inputs:
       day:
         description: "Force a specific day number (optional)"
+        required: false
+      mode:
+        description: "morning or evening (optional)"
         required: false
 jobs:
   run:
@@ -27,3 +31,4 @@ jobs:
           CHAT_ID: ${{ secrets.CHAT1_ID }}
           START_DATE: "2026-12-07"
           DAY_OVERRIDE: ${{ github.event.inputs.day }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 15 * * *' && 'evening' || 'morning') }}
