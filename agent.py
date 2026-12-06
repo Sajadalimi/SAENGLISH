@@ -152,7 +152,7 @@ def brand(draw, img, x, y, light=True):
     draw.text((x, y + 34), "Vocabulary Program", font=font(REG, 17), fill=(170, 184, 210) if light else MUTED)
 
 
-def new_words_card(day, total, items, date_str, path):
+def new_words_card(day, total, items, date_str, path, label=None):
     """items: list of (english, persian)."""
     cols, pad = 2, 40
     rows = (len(items) + cols - 1) // cols
@@ -172,7 +172,7 @@ def new_words_card(day, total, items, date_str, path):
     d.text((pad, 128), f"Day {day}", font=font(BOLD, 72), fill=(255, 255, 255))
     dw = d.textlength(f"Day {day}", font=font(BOLD, 72))
     d.text((pad + dw + 14, 160), f"/ {total}", font=font(REG, 36), fill=GOLD)
-    sub = f"New words  ·  {len(items)}"
+    sub = label or f"New words  ·  {len(items)}"
     d.text((W - pad - d.textlength(sub, font=font(BOLD, 30)), 150), sub, font=font(BOLD, 30), fill=(255, 255, 255))
     # progress
     bx0, bx1, by = pad, W - pad, 242
@@ -188,9 +188,9 @@ def new_words_card(day, total, items, date_str, path):
         d.rounded_rectangle((x0, y0, x0 + cw, y0 + row_h - 8), 14, fill=ROW_A if r % 2 == 0 else ROW_B)
         d.rounded_rectangle((x0, y0 + 10, x0 + 5, y0 + row_h - 18), 3, fill=GOLD)
         en_t, f_en = fit(d, en, BOLD, 31, 205)
-        d.text((x0 + 22, y0 + 8), en_t, font=f_en, fill=NAVY)
+        d.text((x0 + 22, y0 + 8 + (31 - f_en.size) // 2), en_t, font=f_en, fill=NAVY)
         pe_t, f_pe = fit(d, fa(pe), REG, 27, cw - 22 - 215 - 14)
-        d.text((x0 + cw - 16 - d.textlength(pe_t, font=f_pe), y0 + 9), pe_t, font=f_pe, fill=INK)
+        d.text((x0 + cw - 16 - d.textlength(pe_t, font=f_pe), y0 + 9 + (27 - f_pe.size) // 2), pe_t, font=f_pe, fill=INK)
 
     # footer
     fy = H - foot_h + 10
@@ -225,9 +225,13 @@ def main():
     header = (f"<b>📘 Day {day} / {TOTAL_DAYS}</b>\nNew: {len(new)}   |   Review: {n_rev}"
               f"\n≈ {round((len(new) * 10 + n_rev * 4) / 60)} min")
     if new:
-        out = "/tmp/card.png" if not DRY else f"/tmp/card_day{day}.png"
-        new_words_card(day, TOTAL_DAYS, new, date_label(date.fromisoformat(START_DATE) + timedelta(days=day - 1)), out)
-        send_photo(out, header)
+        dlabel = date_label(date.fromisoformat(START_DATE) + timedelta(days=day - 1))
+        parts = [new[k:k + 30] for k in range(0, len(new), 30)]
+        for n, chunk in enumerate(parts, 1):
+            out = f"/tmp/card_day{day}_{n}.png"
+            lab = f"New words  ·  part {n}/{len(parts)}" if len(parts) > 1 else None
+            new_words_card(day, TOTAL_DAYS, chunk, dlabel, out, lab)
+            send_photo(out, header if n == 1 else "")
     else:
         send(header)
 
