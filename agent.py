@@ -64,6 +64,18 @@ def load_words():
     return [(r["word"], r["fa"]) for r in rows]
 
 
+def load_examples():
+    ex = {}
+    try:
+        for ln in open(os.path.join(HERE, "examples.txt"), encoding="utf-8"):
+            if "|" in ln:
+                w, s = ln.rstrip("\n").split("|", 1)
+                ex[w.strip().lower()] = s.strip()
+    except OSError:
+        pass
+    return ex
+
+
 def send(text):
     if DRY:
         print(text, "\n" + "-" * 60)
@@ -142,31 +154,52 @@ def short(fa, n=55):
     return fa if len(fa) <= n else fa[:n - 1] + "…"
 
 
-def run_quiz(day, words, today_new, reviews, n_q=10):
-    """Evening quiz (testing effect): immediate feedback on 10 questions."""
+def run_quiz(day, words, today_new, reviews, learned, weekly=False, n_q=10):
+    """Evening quiz (testing effect). Half the questions go Persian -> English.
+    On Fridays: cumulative quiz over everything learned so far."""
     rng = random.Random(day)
-    pool_new = list(today_new)
-    pool_rev = [x for _, g in reviews for x in g]
+    pool_new, pool_rev = list(today_new), [x for _, g in reviews for x in g]
     rng.shuffle(pool_new)
     rng.shuffle(pool_rev)
-    n_new = min(len(pool_new), 6 if pool_rev else n_q)
-    picks = pool_new[:n_new] + pool_rev[:n_q - n_new]
-    if len(picks) < n_q:
-        picks += pool_new[n_new:n_new + n_q - len(picks)]
+    if weekly and learned:
+        n_q = min(20, len(learned))
+        picks = rng.sample(learned, n_q)
+        title = f"<b>🏁 Weekly cumulative quiz — Day {day}</b>\n{n_q} questions from everything learned so far"
+    else:
+        n_new = min(len(pool_new), 6 if pool_rev else n_q)
+        picks = pool_new[:n_new] + pool_rev[:n_q - n_new]
+        if len(picks) < n_q:
+            picks += pool_new[n_new:n_new + n_q - len(picks)]
+        title = f"<b>🧠 Evening quiz — Day {day}</b>\n{len(picks)} questions · answer from memory"
     if not picks:
         return print("Nothing to quiz")
-    send(f"<b>🧠 Evening quiz — Day {day}</b>\n{len(picks)} questions · answer from memory")
-    all_fa = [fa for _, fa in words]
-    for w, fa in picks:
-        correct_txt = short(fa)
-        wrong = set()
-        while len(wrong) < 3:
-            c = short(rng.choice(all_fa))
-            if c != correct_txt:
-                wrong.add(c)
-        opts = list(wrong) + [correct_txt]
-        rng.shuffle(opts)
-        send_quiz(w, opts, opts.index(correct_txt), f"{w} = {fa}")
+    send(title)
+    all_fa = [short(fa) for _, fa in words]
+    for k, (w, fa) in enumerate(picks):
+        expl = f"{w} = {fa}"
+        if k % 2 == 0:                                  # English -> Persian
+            correct_txt = short(fa)
+            wrong = set()
+            while len(wrong) < 3:
+                c = rng.choice(all_fa)
+                if c != correct_txt:
+                    wrong.add(c)
+            opts = list(wrong) + [correct_txt]
+            rng.shuffle(opts)
+            send_quiz(w, opts, opts.index(correct_txt), expl)
+        else:                                           # Persian -> English
+            wrong = set()
+            while len(wrong) < 3:
+                c, c_fa = rng.choice(words)
+                if c != w and c_fa != fa:               # avoid synonyms with the same meaning
+                    wrong.add(c)
+            opts = list(wrong) + [w]
+            rng.shuffle(opts)
+            send_quiz(f"معنی «{short(fa, 60)}» کدام واژه است؟", opts, opts.index(w), expl)
+    chosen = [w for w, _ in (pool_new + pool_rev)[:3]] or [w for w, _ in picks[:3]]
+    send("<b>✍️ Writing task</b>\nWrite one sentence with each word:\n"
+         + "\n".join(f"• <b>{html.escape(w)}</b>" for w in chosen)
+         + "\n<i>برای هر واژه یک جمله بنویس.</i>")
 
 
 def send_lines(header, lines, limit=3500):
@@ -296,7 +329,9 @@ def main():
     n_rev = sum(len(g) for _, g in reviews)
 
     if MODE == "evening":
-        return run_quiz(day, words, new, reviews)
+        learned = words[: min(day, NEW_DAYS) * per_day]
+        is_friday = (date.fromisoformat(START_DATE) + timedelta(days=day - 1)).weekday() == 4
+        return run_quiz(day, words, new, reviews, learned, weekly=is_friday)
 
     header = (f"<b>📘 Day {day} / {TOTAL_DAYS}</b>\nNew: {len(new)}   |   Review: {n_rev}"
               f"\n≈ {round((len(new) * 8 + n_rev * 3) / 60)} min")
@@ -314,6 +349,11 @@ def main():
             send_album(paths[k:k + 10], header if k == 0 else "")
     else:
         send(header)
+
+    ex = load_examples()
+    ex_lines = [f"<b>{html.escape(w)}</b>\n<i>{html.escape(ex[w.lower()])}</i>" for w, _ in new if w.lower() in ex]
+    if ex_lines:
+        send_lines("<b>💬 Examples in context</b>\n", ex_lines)
 
     for o, g in reviews:
         send_lines(f"<b>🔁 Review — learned {o} day{'s' if o > 1 else ''} ago</b>\n"
