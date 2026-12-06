@@ -6,7 +6,10 @@ Day d: learn the new words of day d, then review the groups learned
 1, 3, 7, 15 and 30 days ago (expanding-interval, Leitner-style schedule).
 """
 import csv, html, math, os, sys, time
-from datetime import date, datetime
+import arabic_reshaper
+from bidi.algorithm import get_display
+from PIL import Image, ImageDraw, ImageFont
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import requests
@@ -18,6 +21,39 @@ TOTAL_DAYS = int(os.environ.get("TOTAL_DAYS", "50"))
 NEW_DAYS = int(os.environ.get("NEW_DAYS", "40"))
 OFFSETS = [1, 3, 7, 15, 30]
 DRY = os.environ.get("DRY_RUN") == "1"
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEJAVU = "/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf"
+REG = os.path.join(HERE, "fonts", "Vazirmatn-Regular.ttf")
+BOLD = os.path.join(HERE, "fonts", "Vazirmatn-Bold.ttf")
+if not os.path.exists(REG):
+    REG, BOLD = DEJAVU % "", DEJAVU % "-Bold"
+LOGO = os.path.join(HERE, "logo.png")      # optional: put your logo here
+JMONTHS = ["Farvardin", "Ordibehesht", "Khordad", "Tir", "Mordad", "Shahrivar",
+           "Mehr", "Aban", "Azar", "Dey", "Bahman", "Esfand"]
+
+
+def g2j(gy, gm, gd):
+    g = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334]
+    gy2 = gy + 1 if gm > 2 else gy
+    days = 355666 + 365 * gy + (gy2 + 3) // 4 - (gy2 + 99) // 100 + (gy2 + 399) // 400 + gd + g[gm - 1]
+    jy = -1595 + 33 * (days // 12053)
+    days %= 12053
+    jy += 4 * (days // 1461)
+    days %= 1461
+    if days > 365:
+        jy += (days - 1) // 365
+        days = (days - 1) % 365
+    if days < 186:
+        jm, jd = 1 + days // 31, 1 + days % 31
+    else:
+        jm, jd = 7 + (days - 186) // 30, 1 + (days - 186) % 30
+    return jy, jm, jd
+
+
+def date_label(d):
+    jy, jm, jd = g2j(d.year, d.month, d.day)
+    return f"{jd} {JMONTHS[jm - 1]} {jy}  ·  {d.strftime('%d %b %Y')}"
+
 
 
 def load_words():
@@ -44,6 +80,22 @@ def send(text):
     time.sleep(1.1)
 
 
+def send_photo(path, caption):
+    if DRY:
+        print("[PHOTO]", path, "|", caption.replace("\n", " / "), "\n" + "-" * 60)
+        return
+    for _ in range(4):
+        with open(path, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                              data={"chat_id": CHAT_ID, "caption": caption, "parse_mode": "HTML"},
+                              files={"photo": f}, timeout=60)
+        if r.status_code == 200:
+            break
+        print("Telegram error", r.status_code, r.text)
+        time.sleep(5)
+    time.sleep(1.1)
+
+
 def send_lines(header, lines, limit=3500):
     buf = header
     for ln in lines:
@@ -53,6 +105,101 @@ def send_lines(header, lines, limit=3500):
         buf += ("\n" if buf else "") + ln
     if buf.strip():
         send(buf)
+
+
+
+NAVY, NAVY2 = (11, 27, 52), (22, 52, 96)
+GOLD = (212, 175, 90)
+INK, MUTED = (24, 34, 54), (110, 122, 146)
+BG, ROW_A, ROW_B = (246, 247, 250), (255, 255, 255), (238, 241, 247)
+W = 1080
+
+
+def font(path, size):
+    return ImageFont.truetype(path, size, layout_engine=ImageFont.Layout.BASIC)
+
+
+def fa(text):
+    return get_display(arabic_reshaper.reshape(text))
+
+
+def fit(draw, text, path, size, max_w, min_size=18):
+    while size > min_size and draw.textlength(text, font=font(path, size)) > max_w:
+        size -= 1
+    f = font(path, size)
+    if draw.textlength(text, font=f) > max_w:
+        while text and draw.textlength(text + "…", font=f) > max_w:
+            text = text[:-1]
+        text += "…"
+    return text, f
+
+
+def brand(draw, img, x, y, light=True):
+    """Logo (logo.png if present) + 'SA Invest' wordmark."""
+    col = (255, 255, 255) if light else NAVY
+    if os.path.exists(LOGO):
+        lg = Image.open(LOGO).convert("RGBA")
+        lg.thumbnail((56, 56))
+        img.paste(lg, (x, y), lg)
+        x += lg.width + 14
+    else:
+        draw.rounded_rectangle((x, y, x + 52, y + 52), 12, fill=GOLD)
+        f = font(BOLD, 26)
+        t = "SA"
+        draw.text((x + 26 - draw.textlength(t, font=f) / 2, y + 8), t, font=f, fill=NAVY)
+        x += 66
+    draw.text((x, y + 2), "SA Invest", font=font(BOLD, 30), fill=col)
+    draw.text((x, y + 34), "Vocabulary Program", font=font(REG, 17), fill=(170, 184, 210) if light else MUTED)
+
+
+def new_words_card(day, total, items, date_str, path):
+    """items: list of (english, persian)."""
+    cols, pad = 2, 40
+    rows = (len(items) + cols - 1) // cols
+    row_h, head_h, foot_h = 66, 290, 120
+    H = head_h + rows * row_h + 40 + foot_h
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+
+    # header gradient
+    for yy in range(head_h):
+        t = yy / head_h
+        c = tuple(int(NAVY[i] + (NAVY2[i] - NAVY[i]) * t) for i in range(3))
+        d.line((0, yy, W, yy), fill=c)
+    d.rectangle((0, head_h - 5, W, head_h), fill=GOLD)
+    brand(d, img, pad, 34)
+    d.text((W - pad - d.textlength(date_str, font=font(REG, 22)), 44), date_str, font=font(REG, 22), fill=(170, 184, 210))
+    d.text((pad, 128), f"Day {day}", font=font(BOLD, 72), fill=(255, 255, 255))
+    dw = d.textlength(f"Day {day}", font=font(BOLD, 72))
+    d.text((pad + dw + 14, 160), f"/ {total}", font=font(REG, 36), fill=GOLD)
+    sub = f"New words  ·  {len(items)}"
+    d.text((W - pad - d.textlength(sub, font=font(BOLD, 30)), 150), sub, font=font(BOLD, 30), fill=(255, 255, 255))
+    # progress
+    bx0, bx1, by = pad, W - pad, 242
+    d.rounded_rectangle((bx0, by, bx1, by + 14), 7, fill=(52, 78, 124))
+    d.rounded_rectangle((bx0, by, bx0 + max(14, int((bx1 - bx0) * day / total)), by + 14), 7, fill=GOLD)
+
+    # grid (fills column by column so order is easy to follow)
+    cw = (W - 2 * pad - 20) // cols
+    for i, (en, pe) in enumerate(items):
+        c, r = divmod(i, rows)
+        x0 = pad + c * (cw + 20)
+        y0 = head_h + 30 + r * row_h
+        d.rounded_rectangle((x0, y0, x0 + cw, y0 + row_h - 8), 14, fill=ROW_A if r % 2 == 0 else ROW_B)
+        d.rounded_rectangle((x0, y0 + 10, x0 + 5, y0 + row_h - 18), 3, fill=GOLD)
+        en_t, f_en = fit(d, en, BOLD, 31, 205)
+        d.text((x0 + 22, y0 + 8), en_t, font=f_en, fill=NAVY)
+        pe_t, f_pe = fit(d, fa(pe), REG, 27, cw - 22 - 215 - 14)
+        d.text((x0 + cw - 16 - d.textlength(pe_t, font=f_pe), y0 + 9), pe_t, font=f_pe, fill=INK)
+
+    # footer
+    fy = H - foot_h + 10
+    d.line((pad, fy, W - pad, fy), fill=(214, 220, 232), width=2)
+    brand(d, img, pad, fy + 24, light=False)
+    msg = "Review the previous days before moving on"
+    d.text((W - pad - d.textlength(msg, font=font(REG, 20)), fy + 42), msg, font=font(REG, 20), fill=MUTED)
+    img.save(path, "PNG", optimize=True)
+    return path
 
 
 def main():
@@ -75,12 +222,14 @@ def main():
     reviews = [(o, g) for o, g in reviews if g]
     n_rev = sum(len(g) for _, g in reviews)
 
-    send(f"<b>📘 Day {day} / {TOTAL_DAYS}</b>\nNew: {len(new)}   |   Review: {n_rev}"
-         f"\n≈ {round((len(new) * 10 + n_rev * 4) / 60)} min")
-
+    header = (f"<b>📘 Day {day} / {TOTAL_DAYS}</b>\nNew: {len(new)}   |   Review: {n_rev}"
+              f"\n≈ {round((len(new) * 10 + n_rev * 4) / 60)} min")
     if new:
-        send_lines("<b>🆕 New words</b>\n",
-                   [f"<b>{html.escape(w)}</b> — {html.escape(fa)}" for w, fa in new])
+        out = "/tmp/card.png" if not DRY else f"/tmp/card_day{day}.png"
+        new_words_card(day, TOTAL_DAYS, new, date_label(date.fromisoformat(START_DATE) + timedelta(days=day - 1)), out)
+        send_photo(out, header)
+    else:
+        send(header)
 
     for o, g in reviews:
         send_lines(f"<b>🔁 Review — learned {o} day{'s' if o > 1 else ''} ago</b>\n"
@@ -90,3 +239,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
