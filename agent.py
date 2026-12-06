@@ -58,22 +58,28 @@ def date_label(d):
 
 
 def load_words():
+    """Words in a fixed, mixed order: every day gets an equal share of each book
+    (easy and hard together), shuffled inside the day. Same order on every run."""
     with open("words.csv", newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    rows.sort(key=lambda r: (int(r["book"]), int(r["unit"])))
-    return [(r["word"], r["fa"]) for r in rows]
-
-
-def load_examples():
-    ex = {}
-    try:
-        for ln in open(os.path.join(HERE, "examples.txt"), encoding="utf-8"):
-            if "|" in ln:
-                w, s = ln.rstrip("\n").split("|", 1)
-                ex[w.strip().lower()] = s.strip()
-    except OSError:
-        pass
-    return ex
+    books = {}
+    for r in rows:
+        books.setdefault(int(r["book"]), []).append((r["word"], r["fa"]))
+    for b, lst in books.items():
+        random.Random(2026 + b).shuffle(lst)
+    n_books = len(books)
+    per_book = math.ceil(max(len(v) for v in books.values()) / NEW_DAYS)
+    order = []
+    for d in range(NEW_DAYS):
+        day_chunk = []
+        for b in sorted(books):
+            day_chunk += books[b][d * per_book:(d + 1) * per_book]
+        random.Random(d + 1).shuffle(day_chunk)
+        order += day_chunk
+    seen = {w for w, _ in order}
+    for b in sorted(books):                       # safety: anything left over goes at the end
+        order += [x for x in books[b] if x[0] not in seen]
+    return order
 
 
 def load_pairs(name):
