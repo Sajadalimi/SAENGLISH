@@ -14,7 +14,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests
+      - run: pip install requests pillow arabic-reshaper python-bidi
+      - name: Download Persian font
+        run: |
+          mkdir -p fonts
+          for f in Regular Bold; do
+            curl -fsSL -o fonts/Vazirmatn-$f.ttf "https://raw.githubusercontent.com/rastikerdar/vazirmatn/master/fonts/ttf/Vazirmatn-$f.ttf" || true
+          done
       - run: python agent.py
         env:
           BOT_TOKEN: ${{ secrets.BOT1_TOKEN }}
