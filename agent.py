@@ -76,6 +76,18 @@ def load_examples():
     return ex
 
 
+def load_pairs(name):
+    d = {}
+    try:
+        for ln in open(os.path.join(HERE, name), encoding="utf-8"):
+            if "|" in ln:
+                w, s = ln.rstrip("\n").split("|", 1)
+                d[w.strip().lower()] = s.strip()
+    except OSError:
+        pass
+    return d
+
+
 def send(text):
     if DRY:
         print(text, "\n" + "-" * 60)
@@ -258,19 +270,49 @@ def brand(draw, img, x, y, light=True):
     draw.text((x, y + 34), "Vocabulary Program", font=font(REG, 17), fill=(170, 184, 210) if light else MUTED)
 
 
+def wrap(draw, text, fnt, max_w):
+    lines, cur = [], ""
+    for word in text.split():
+        t = (cur + " " + word).strip()
+        if draw.textlength(t, font=fnt) <= max_w or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = word
+    if cur:
+        lines.append(cur)
+    return lines
+
+
 def new_words_card(day, total, items, date_str, path, label=None):
-    """items: list of (english, persian)."""
-    cols, pad = 2, 40
-    rows = (len(items) + cols - 1) // cols
-    row_h, head_h, foot_h = 66, 290, 120
-    H = head_h + rows * row_h + 40 + foot_h
+    """items: list of (english, persian, collocation|None, example|None)."""
+    pad, gap = 40, 20
+    cw = (W - 2 * pad - gap) // 2
+    head_h, foot_h, base_h = 290, 120, 66
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    f_col, f_ex = font(BOLD, 20), font(REG, 19)
+
+    heights, ex_lines = [], []
+    for en, pe, coll, ex in items:
+        lines = wrap(probe, ex, f_ex, cw - 44) if ex else []
+        ex_lines.append(lines)
+        heights.append(base_h + (6 + 26 + 25 * len(lines) + 4 if (coll or ex) else 0))
+    half, acc, split = sum(heights) / 2, 0, len(items)
+    for k, h in enumerate(heights):
+        if acc + h / 2 >= half:
+            split = k
+            break
+        acc += h
+    split = max(1, min(split, len(items) - 1)) if len(items) > 1 else len(items)
+    cols = [list(range(0, split)), list(range(split, len(items)))]
+    col_h = [sum(heights[k] for k in c) for c in cols]
+    H = head_h + 30 + max(col_h) + 30 + foot_h
+
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-
-    # header gradient
     for yy in range(head_h):
         t = yy / head_h
-        c = tuple(int(NAVY[i] + (NAVY2[i] - NAVY[i]) * t) for i in range(3))
+        c = tuple(int(NAVY[n] + (NAVY2[n] - NAVY[n]) * t) for n in range(3))
         d.line((0, yy, W, yy), fill=c)
     d.rectangle((0, head_h - 5, W, head_h), fill=GOLD)
     brand(d, img, pad, 34)
@@ -278,27 +320,36 @@ def new_words_card(day, total, items, date_str, path, label=None):
     d.text((pad, 128), f"Day {day}", font=font(BOLD, 72), fill=(255, 255, 255))
     dw = d.textlength(f"Day {day}", font=font(BOLD, 72))
     d.text((pad + dw + 14, 160), f"/ {total}", font=font(REG, 36), fill=GOLD)
-    sub = label or f"New words  ·  {len(items)}"
+    sub = label or f"New words  \u00b7  {len(items)}"
     d.text((W - pad - d.textlength(sub, font=font(BOLD, 30)), 150), sub, font=font(BOLD, 30), fill=(255, 255, 255))
-    # progress
     bx0, bx1, by = pad, W - pad, 242
     d.rounded_rectangle((bx0, by, bx1, by + 14), 7, fill=(52, 78, 124))
     d.rounded_rectangle((bx0, by, bx0 + max(14, int((bx1 - bx0) * day / total)), by + 14), 7, fill=GOLD)
 
-    # grid (fills column by column so order is easy to follow)
-    cw = (W - 2 * pad - 20) // cols
-    for i, (en, pe) in enumerate(items):
-        c, r = divmod(i, rows)
-        x0 = pad + c * (cw + 20)
-        y0 = head_h + 30 + r * row_h
-        d.rounded_rectangle((x0, y0, x0 + cw, y0 + row_h - 8), 14, fill=ROW_A if r % 2 == 0 else ROW_B)
-        d.rounded_rectangle((x0, y0 + 10, x0 + 5, y0 + row_h - 18), 3, fill=GOLD)
-        en_t, f_en = fit(d, en, BOLD, 31, 205)
-        d.text((x0 + 22, y0 + 8 + (31 - f_en.size) // 2), en_t, font=f_en, fill=NAVY)
-        pe_t, f_pe = fit(d, fa(pe), REG, 27, cw - 22 - 215 - 14)
-        d.text((x0 + cw - 16 - d.textlength(pe_t, font=f_pe), y0 + 9 + (27 - f_pe.size) // 2), pe_t, font=f_pe, fill=INK)
+    for c, idxs in enumerate(cols):
+        x0 = pad + c * (cw + gap)
+        y0 = head_h + 30
+        for n, k in enumerate(idxs):
+            en, pe, coll, ex = items[k]
+            h = heights[k]
+            d.rounded_rectangle((x0, y0, x0 + cw, y0 + h - 8), 14, fill=ROW_A if n % 2 == 0 else ROW_B)
+            d.rounded_rectangle((x0, y0 + 10, x0 + 5, y0 + h - 18), 3, fill=GOLD)
+            en_t, f_en = fit(d, en, BOLD, 31, 205)
+            d.text((x0 + 22, y0 + 8 + (31 - f_en.size) // 2), en_t, font=f_en, fill=NAVY)
+            pe_t, f_pe = fit(d, fa(pe), REG, 27, cw - 22 - 215 - 14)
+            d.text((x0 + cw - 16 - d.textlength(pe_t, font=f_pe), y0 + 9 + (27 - f_pe.size) // 2), pe_t, font=f_pe, fill=INK)
+            if coll or ex:
+                yy = y0 + base_h - 6
+                d.line((x0 + 22, yy - 2, x0 + cw - 16, yy - 2), fill=(222, 227, 238), width=1)
+                yy += 4
+                if coll:
+                    d.text((x0 + 22, yy), "\u25b8 " + coll, font=f_col, fill=(150, 108, 22))
+                yy += 26
+                for ln in ex_lines[k]:
+                    d.text((x0 + 22, yy), ln, font=f_ex, fill=MUTED)
+                    yy += 25
+            y0 += h
 
-    # footer
     fy = H - foot_h + 10
     d.line((pad, fy, W - pad, fy), fill=(214, 220, 232), width=2)
     brand(d, img, pad, fy + 24, light=False)
@@ -340,7 +391,9 @@ def main():
         size = math.ceil(len(new) / math.ceil(len(new) / 30))   # equal-sized cards (<= 30 words)
         parts = [new[k:k + size] for k in range(0, len(new), size)]
         paths = []
+        ex, co = load_pairs("examples.txt"), load_pairs("collocations.txt")
         for n, chunk in enumerate(parts, 1):
+            chunk = [(w, fa_, co.get(w.lower()), ex.get(w.lower())) for w, fa_ in chunk]
             out = f"/tmp/card_day{day}_{n}.png"
             lab = f"New words  ·  part {n}/{len(parts)}" if len(parts) > 1 else None
             new_words_card(day, TOTAL_DAYS, chunk, dlabel, out, lab)
@@ -349,11 +402,6 @@ def main():
             send_album(paths[k:k + 10], header if k == 0 else "")
     else:
         send(header)
-
-    ex = load_examples()
-    ex_lines = [f"<b>{html.escape(w)}</b>\n<i>{html.escape(ex[w.lower()])}</i>" for w, _ in new if w.lower() in ex]
-    if ex_lines:
-        send_lines("<b>💬 Examples in context</b>\n", ex_lines)
 
     for o, g in reviews:
         send_lines(f"<b>🔁 Review — learned {o} day{'s' if o > 1 else ''} ago</b>\n"
