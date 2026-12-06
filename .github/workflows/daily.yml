@@ -1,0 +1,28 @@
+name: daily-vocab
+on:
+  schedule:
+    - cron: "30 3 * * *"        # 07:00 Tehran time (UTC+3:30)
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Force a specific day number (optional)"
+        required: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - uses: actions/cache@v4
+        with:
+          path: cache.json
+          key: dict-${{ github.run_id }}
+          restore-keys: dict-
+      - run: python agent.py
+        env:
+          BOT_TOKEN: ${{ secrets.BOT1_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT1_ID }}
+          START_DATE: "2026-12-07"
+          DAY_OVERRIDE: ${{ github.event.inputs.day }}
