@@ -1,0 +1,446 @@
+abandon|abandon a plan
+absence|in the absence of
+accommodate|accommodate guests
+acknowledge|acknowledge a mistake
+acquire|acquire a skill
+adolescent|adolescent years
+affection|show affection
+agency|travel agency
+alter|alter a plan
+ambassador|ambassador to a country
+ambitious|ambitious plan
+anticipate|anticipate a problem
+apprentice|an apprentice to a master
+aptitude|aptitude for math
+assure|assure someone of something
+attack|launch an attack
+bargain|a real bargain
+benefactor|a generous benefactor
+blend|blend ingredients
+bond|a strong bond
+boom|an economic boom
+brief|a brief statement
+brilliant|a brilliant idea
+broadcast|broadcast live
+casual|casual clothes
+caution|proceed with caution
+certificate|a birth certificate
+circulate|circulate blood
+circumstance|under the circumstances
+collapse|a building collapses
+commission|a sales commission
+compensate|compensate for a loss
+complaint|file a complaint
+complement|complement each other
+confess|confess to a crime
+confine|confine to bed
+conquer|conquer a country
+console|console a friend
+contrary|contrary to belief
+cope|cope with stress
+creature|a living creature
+criticism|face criticism
+currency|foreign currency
+decent|a decent job
+defeat|admit defeat
+deliberate|a deliberate act
+departure|time of departure
+derive|derive from Latin
+desperate|desperate for help
+destruction|widespread destruction
+deter|deter crime
+devastate|devastate a region
+devise|devise a plan
+diligent|a diligent worker
+discourage|discourage someone from
+disguise|in disguise
+dismiss|dismiss an idea
+dispute|settle a dispute
+dissolve|dissolve in water
+distinct|a distinct difference
+domestic|domestic flights
+dominant|a dominant position
+dose|a daily dose
+draft|a first draft
+drain|drain the water
+drift|drift apart
+dynasty|a ruling dynasty
+ease|with ease
+elegant|an elegant solution
+embrace|embrace change
+encounter|encounter difficulties
+endure|endure hardship
+enforce|enforce the law
+entire|the entire day
+envy|green with envy
+evident|clearly evident
+exaggerate|exaggerate the facts
+exceed|exceed the limit
+execute|execute a plan
+exhausting|an exhausting day
+expedition|an expedition to the Pole
+expertise|technical expertise
+exploit|exploit resources
+extensive|extensive research
+extent|to some extent
+fade|fade away
+famine|suffer from famine
+fate|decide someone's fate
+fierce|fierce competition
+fraction|a small fraction
+fracture|a bone fracture
+furthermore|furthermore, ...
+gamble|gamble on something
+gaze|gaze at the sky
+gender|gender equality
+glance|a quick glance
+grasp|grasp an idea
+grateful|be grateful for
+grief|overcome with grief
+harvest|the rice harvest
+heritage|cultural heritage
+hesitate|hesitate to ask
+hinder|hinder progress
+horizon|on the horizon
+humble|a humble origin
+illusion|an optical illusion
+imitate|imitate a sound
+implement|implement a plan
+incident|a serious incident
+independence|gain independence
+inherit|inherit a fortune
+inquire|inquire about prices
+insight|gain insight into
+institution|a financial institution
+interior|interior design
+invade|invade a country
+irritate|irritate the skin
+jealous|jealous of someone
+justice|social justice
+liberty|personal liberty
+literary|literary works
+loyal|a loyal friend
+luxury|a luxury car
+magnificent|a magnificent view
+massive|a massive increase
+maximum|maximum speed
+mercy|show mercy
+merit|judge on merit
+miserable|feel miserable
+modest|a modest income
+mutual|mutual respect
+necessity|a basic necessity
+neglect|neglect a duty
+noble|a noble cause
+nourish|nourish the body
+nuclear|nuclear energy
+originate|originate from
+outcome|the final outcome
+overlook|overlook a detail
+persist|persist in doing
+pile|a pile of papers
+plot|the plot of a film
+portray|portray a character
+postpone|postpone a meeting
+precious|a precious gift
+prejudice|racial prejudice
+presume|presume innocent
+priority|a top priority
+privacy|invade privacy
+profound|a profound effect
+prospect|job prospects
+prosper|prosper in business
+province|a northern province
+punishment|a harsh punishment
+rebel|rebel against rules
+recommend|highly recommend
+refuge|take refuge
+relief|a great relief
+remote|a remote area
+reproduce|reproduce quickly
+resign|resign from a post
+restore|restore order
+retreat|beat a retreat
+retrieve|retrieve data
+revenge|take revenge
+revolution|a political revolution
+ridiculous|a ridiculous idea
+rival|a business rival
+routine|a daily routine
+rumor|spread a rumor
+scatter|scatter seeds
+scheme|a pension scheme
+seize|seize an opportunity
+seldom|seldom happen
+sensible|a sensible choice
+shallow|shallow water
+sneak|sneak out
+sorrow|deep sorrow
+span|span a river
+spectacle|a magnificent spectacle
+stubborn|stubborn as a mule
+sustain|sustain life
+swift|a swift response
+sympathy|express sympathy
+tame|tame an animal
+tempt|be tempted to
+tender|tender meat
+terrific|a terrific idea
+tolerate|tolerate differences
+tragedy|a national tragedy
+trait|a personality trait
+tremendous|tremendous success
+trigger|trigger a reaction
+triumph|a triumph over
+underlying|the underlying cause
+unify|unify a nation
+urgent|an urgent matter
+vanish|vanish without a trace
+venture|a joint venture
+vessel|a blood vessel
+vital|of vital importance
+withdraw|withdraw money
+worship|a place of worship
+yield|yield results
+absurd|an absurd idea
+accountable|held accountable for
+acute|acute pain
+adapt|adapt to change
+adhere|adhere to rules
+advocate|advocate for change
+aggregate|in the aggregate
+allocate|allocate funds
+analytic|analytic skills
+assess|assess the risk
+asset|a valuable asset
+assimilate|assimilate information
+attempt|make an attempt
+audit|an annual audit
+authorize|authorize a payment
+awareness|raise awareness
+boost|boost sales
+brainstorm|brainstorm ideas
+bribe|accept a bribe
+budget|a tight budget
+cease|cease to exist
+certify|certify a document
+chaotic|a chaotic scene
+cite|cite a source
+coherent|a coherent argument
+collaborate|collaborate with a team
+collision|a head-on collision
+commence|commence work
+commodity|a basic commodity
+compassionate|a compassionate heart
+compel|compel someone to act
+competent|a competent doctor
+compile|compile a report
+compress|compress a file
+conform|conform to standards
+contaminate|contaminate water
+contradict|contradict a statement
+cooperate|cooperate with police
+coordinate|coordinate efforts
+correlate|correlate with
+corrupt|a corrupt official
+counterpart|a foreign counterpart
+credible|a credible source
+curb|curb inflation
+deceptive|deceptive advertising
+defer|defer payment
+deficiency|vitamin deficiency
+definitive|a definitive answer
+denote|denote a meaning
+deterioration|a rapid deterioration
+deviate|deviate from the norm
+devoid|devoid of meaning
+diagnose|diagnose a disease
+differentiate|differentiate between
+disclose|disclose information
+discord|sow discord
+dispose|dispose of waste
+disprove|disprove a theory
+disrupt|disrupt traffic
+distinctive|a distinctive style
+diverge|diverge from
+diversity|cultural diversity
+dominance|global dominance
+dynamic|a dynamic personality
+elusive|an elusive goal
+emit|emit light
+emphasis|place emphasis on
+enact|enact a law
+endorse|endorse a candidate
+ensure|ensure safety
+envious|envious of
+equate|equate with
+equivalent|the equivalent of
+erroneous|an erroneous belief
+essence|in essence
+ethics|medical ethics
+excel|excel at
+exceptional|an exceptional talent
+excess|in excess of
+explicit|explicit instructions
+extension|an extension of time
+extinction|face extinction
+fabulous|a fabulous time
+federation|a sports federation
+festive|a festive season
+fluid|body fluids
+forthcoming|a forthcoming book
+foster|foster growth
+framework|a legal framework
+frantic|a frantic search
+fraud|commit fraud
+generate|generate income
+gorgeous|a gorgeous view
+gratify|gratify a desire
+guidance|seek guidance
+habitual|a habitual behavior
+hazard|a health hazard
+heredity|genetic heredity
+hierarchy|a social hierarchy
+homogeneous|a homogeneous group
+hone|hone a skill
+humane|humane treatment
+hypothesis|test a hypothesis
+ideology|a political ideology
+immune|immune to a disease
+imperative|it is imperative that
+improvise|improvise a speech
+impulse|on impulse
+inadvertent|an inadvertent error
+incentive|a financial incentive
+indicate|indicate a trend
+induce|induce sleep
+inevitable|an inevitable result
+infrastructure|public infrastructure
+inhibit|inhibit growth
+inseparable|inseparable friends
+integral|an integral part
+integrate|integrate into society
+integrity|personal integrity
+intellect|a sharp intellect
+interpret|interpret data
+intimate|an intimate friend
+invalid|an invalid password
+invoke|invoke a law
+justify|justify a decision
+keen|keen on
+latitude|at a latitude of
+legacy|leave a legacy
+legislate|legislate against
+legitimate|a legitimate claim
+magnify|magnify an image
+mainstream|mainstream media
+mandatory|mandatory training
+manifest|manifest itself
+manipulate|manipulate data
+masterpiece|a literary masterpiece
+mechanism|a defense mechanism
+mend|mend a fence
+merchandise|sell merchandise
+mere|a mere coincidence
+metabolism|a slow metabolism
+minimal|minimal damage
+mobilize|mobilize support
+morale|boost morale
+mortgage|pay off a mortgage
+motive|a clear motive
+multitude|a multitude of reasons
+notion|a vague notion
+notorious|notorious for
+novelty|a novelty item
+nuisance|a public nuisance
+obstruct|obstruct traffic
+omission|an error of omission
+ongoing|an ongoing process
+onset|the onset of winter
+outlook|a positive outlook
+outrage|public outrage
+overall|overall performance
+oversee|oversee a project
+partiality|show partiality
+penalize|penalize for lateness
+permanent|a permanent job
+phase|the first phase
+pioneer|a pioneer in medicine
+pledge|a pledge of support
+plunge|plunge into debt
+precise|precise measurements
+predominant|a predominant role
+premise|on the premise that
+prescribe|prescribe medication
+prevail|common sense prevails
+prevalent|widely prevalent
+prohibit|strictly prohibited
+prolong|prolong a stay
+prophecy|fulfill a prophecy
+proponent|a proponent of reform
+proximity|in close proximity
+publicize|publicize an event
+pursuit|the pursuit of happiness
+rehearse|rehearse a speech
+reflex|a reflex action
+refine|refine a design
+regime|a military regime
+reject|reject an offer
+remedy|a natural remedy
+render|render assistance
+replenish|replenish supplies
+reputable|a reputable company
+resourceful|a resourceful person
+respective|their respective roles
+restrict|restrict access
+revenue|annual revenue
+rigid|rigid rules
+rubbish|collect rubbish
+sacrifice|make a sacrifice
+scope|the scope of work
+scorn|treat with scorn
+sector|the private sector
+seizure|an epileptic seizure
+sequence|in sequence
+significance|historical significance
+signify|signify approval
+sinister|a sinister plot
+skeptic|a healthy skeptic
+soar|prices soar
+soothe|soothe a baby
+spatial|spatial awareness
+specify|specify a date
+spontaneous|a spontaneous reaction
+sterile|a sterile environment
+straightforward|a straightforward answer
+stranded|stranded overnight
+strife|civil strife
+subsequent|subsequent events
+subsidy|a government subsidy
+subsist|subsist on little
+substitute|a substitute for
+surplus|a trade surplus
+susceptible|susceptible to
+suspend|suspend a service
+synthesis|a synthesis of ideas
+tangle|in a tangle
+tenant|a tenant farmer
+theoretical|theoretical knowledge
+transaction|a bank transaction
+transition|a smooth transition
+transmit|transmit a signal
+tribute|pay tribute
+undertake|undertake a task
+unrest|political unrest
+upgrade|upgrade software
+utility|public utilities
+validate|validate a ticket
+vanity|vanity fair
+verify|verify information
+viable|a viable option
+vigorous|vigorous exercise
+violate|violate a rule
+virtue|a great virtue
+voluntary|voluntary work
+vow|take a vow
+widespread|widespread support
