@@ -1,1201 +1,1201 @@
-book,unit,word
-1,1,agree
-1,1,alcohol
-1,1,arrive
-1,1,August
-1,1,boat
-1,1,breakfast
-1,1,camera
-1,1,capital
-1,1,catch
-1,1,duck
-1,1,enjoy
-1,1,invite
-1,1,love
-1,1,month
-1,1,travel
-1,1,typical
-1,1,visit
-1,1,weather
-1,1,week
-1,1,wine
-1,2,adventure
-1,2,approach
-1,2,carefully
-1,2,chemical
-1,2,create
-1,2,evil
-1,2,experiment
-1,2,kill
-1,2,laboratory
-1,2,laugh
-1,2,loud
-1,2,nervous
-1,2,noise
-1,2,project
-1,2,scare
-1,2,secret
-1,2,sense
-1,2,shout
-1,2,smell
-1,2,terrible
-1,2,worse
-1,3,alien
-1,3,among
-1,3,chart
-1,3,cloud
-1,3,describe
-1,3,ever
-1,3,fail
-1,3,grade
-1,3,instead
-1,3,library
-1,3,photograph
-1,3,planet
-1,3,report
-1,3,several
-1,3,shape
-1,3,solve
-1,3,suddenly
-1,3,suppose
-1,3,understand
-1,3,view
-1,4,appropriate
-1,4,avoid
-1,4,behave
-1,4,calm
-1,4,concern
-1,4,content
-1,4,expect
-1,4,frequently
-1,4,habit
-1,4,instruct
-1,4,issue
-1,4,none
-1,4,patient
-1,4,positive
-1,4,punish
-1,4,represent
-1,4,shake
-1,4,spread
-1,4,stroll
-1,4,village
-1,5,active
-1,5,adult
-1,5,age
-1,5,bad
-1,5,balance
-1,5,bike
-1,5,choose
-1,5,doctor
-1,5,during
-1,5,football
-1,5,fun
-1,5,game
-1,5,golf
-1,5,heart
-1,5,increase
-1,5,kilometer
-1,5,life
-1,5,often
-1,5,plenty
-1,5,weight
-1,6,apart
-1,6,attribute
-1,6,bilingual
-1,6,completely
-1,6,dash
-1,6,disgust
-1,6,fashionable
-1,6,foreign
-1,6,gulf
-1,6,mirror
-1,6,natural
-1,6,nowadays
-1,6,participant
-1,6,ritual
-1,6,spoken
-1,6,sport
-1,6,surprised
-1,6,tense
-1,6,totally
-1,6,vague
-1,7,allow
-1,7,announce
-1,7,beside
-1,7,challenge
-1,7,claim
-1,7,condition
-1,7,contribute
-1,7,difference
-1,7,divide
-1,7,expert
-1,7,famous
-1,7,force
-1,7,harm
-1,7,lay
-1,7,peace
-1,7,prince
-1,7,protect
-1,7,sudden
-1,7,therefore
-1,8,accept
-1,8,arrange
-1,8,attend
-1,8,chase
-1,8,contrast
-1,8,encourage
-1,8,familiar
-1,8,grab
-1,8,hang
-1,8,huge
-1,8,necessary
-1,8,pattern
-1,8,propose
-1,8,purpose
-1,8,release
-1,8,require
-1,8,satisfied
-1,8,single
-1,8,tear
-1,8,theory
-1,9,animal
-1,9,bus
-1,9,cat
-1,9,command
-1,9,depend
-1,9,dog
-1,9,door
-1,9,friend
-1,9,hear
-1,9,help
-1,9,horse
-1,9,hospital
-1,9,leg
-1,9,medical
-1,9,open
-1,9,pull
-1,9,rabbit
-1,9,school
-1,9,see
-1,9,service
-1,10,benefit
-1,10,certain
-1,10,chance
-1,10,effect
-1,10,essential
-1,10,far
-1,10,focus
-1,10,function
-1,10,grass
-1,10,guard
-1,10,image
-1,10,immediate
-1,10,primary
-1,10,proud
-1,10,remain
-1,10,rest
-1,10,separate
-1,10,site
-1,10,tail
-1,10,trouble
-1,11,advertise
-1,11,aware
-1,11,battery
-1,11,black
-1,11,city
-1,11,clean
-1,11,country
-1,11,develop
-1,11,electric
-1,11,eventually
-1,11,fact
-1,11,glass
-1,11,history
-1,11,nature
-1,11,never
-1,11,people
-1,11,plastic
-1,11,problem
-1,11,street
-1,11,think
-1,12,alone
-1,12,apartment
-1,12,article
-1,12,artist
-1,12,attitude
-1,12,beauty
-1,12,compare
-1,12,judge
-1,12,magazine
-1,12,material
-1,12,meal
-1,12,method
-1,12,neighbor
-1,12,professional
-1,12,profit
-1,12,quality
-1,12,space
-1,12,stair
-1,12,symbol
-1,12,thin
-1,13,accounting
-1,13,appeal
-1,13,assume
-1,13,borrow
-1,13,client
-1,13,downtown
-1,13,dull
-1,13,embarrass
-1,13,fare
-1,13,former
-1,13,found
-1,13,invest
-1,13,loan
-1,13,practical
-1,13,quarter
-1,13,salary
-1,13,scholarship
-1,13,temporary
-1,13,treasure
-1,13,urge
-1,14,coach
-1,14,control
-1,14,description
-1,14,direct
-1,14,exam
-1,14,example
-1,14,limit
-1,14,local
-1,14,magical
-1,14,mail
-1,14,novel
-1,14,outline
-1,14,poet
-1,14,print
-1,14,scene
-1,14,sheet
-1,14,silly
-1,14,store
-1,14,suffer
-1,14,technology
-1,15,across
-1,15,breathe
-1,15,characteristic
-1,15,consume
-1,15,excite
-1,15,extremely
-1,15,fear
-1,15,fortunate
-1,15,happen
-1,15,length
-1,15,mistake
-1,15,observe
-1,15,opportunity
-1,15,prize
-1,15,race
-1,15,realize
-1,15,respond
-1,15,risk
-1,15,wonder
-1,15,yet
-1,16,art
-1,16,book
-1,16,clothes
-1,16,community
-1,16,December
-1,16,dinner
-1,16,end
-1,16,exchange
-1,16,family
-1,16,from
-1,16,green
-1,16,home
-1,16,January
-1,16,red
-1,16,seven
-1,16,start
-1,16,together
-1,16,university
-1,16,wear
-1,16,year
-1,17,appreciate
-1,17,available
-1,17,beat
-1,17,bright
-1,17,celebrate
-1,17,decide
-1,17,disappear
-1,17,else
-1,17,fair
-1,17,flow
-1,17,forward
-1,17,hill
-1,17,level
-1,17,lone
-1,17,puddle
-1,17,response
-1,17,season
-1,17,solution
-1,17,waste
-1,17,whether
-1,18,always
-1,18,ask
-1,18,banana
-1,18,bread
-1,18,cake
-1,18,carrot
-1,18,chicken
-1,18,chocolate
-1,18,contain
-1,18,delicious
-1,18,diet
-1,18,eat
-1,18,food
-1,18,fruit
-1,18,great
-1,18,health
-1,18,recipe
-1,18,restaurant
-1,18,special
-1,18,water
-1,19,alive
-1,19,bone
-1,19,bother
-1,19,captain
-1,19,conclusion
-1,19,doubt
-1,19,explore
-1,19,glad
-1,19,however
-1,19,injustice
-1,19,international
-1,19,lawyer
-1,19,mention
-1,19,old
-1,19,policy
-1,19,social
-1,19,speech
-1,19,staff
-1,19,toward
-1,19,wood
-1,20,achieve
-1,20,advise
-1,20,already
-1,20,basic
-1,20,bit
-1,20,consider
-1,20,destroy
-1,20,entertain
-1,20,extra
-1,20,goal
-1,20,lie
-1,20,meat
-1,20,opinion
-1,20,real
-1,20,reflect
-1,20,regard
-1,20,serve
-1,20,vegetable
-1,20,war
-1,20,worth
-1,21,appear
-1,21,base
-1,21,brain
-1,21,career
-1,21,clerk
-1,21,effort
-1,21,enter
-1,21,excellent
-1,21,hero
-1,21,hurry
-1,21,inform
-1,21,later
-1,21,leave
-1,21,locate
-1,21,nurse
-1,21,operation
-1,21,pain
-1,21,refuse
-1,21,though
-1,21,various
-1,22,actual
-1,22,amaze
-1,22,charge
-1,22,comfort
-1,22,contact
-1,22,customer
-1,22,deliver
-1,22,earn
-1,22,gate
-1,22,include
-1,22,manage
-1,22,mystery
-1,22,occur
-1,22,opposite
-1,22,plate
-1,22,receive
-1,22,reward
-1,22,set
-1,22,steal
-1,22,thief
-1,23,advance
-1,23,athlete
-1,23,average
-1,23,behavior
-1,23,behind
-1,23,course
-1,23,lower
-1,23,match
-1,23,member
-1,23,mental
-1,23,passenger
-1,23,personality
-1,23,poem
-1,23,pole
-1,23,remove
-1,23,safety
-1,23,shoot
-1,23,sound
-1,23,swim
-1,23,web
-1,24,block
-1,24,bury
-1,24,cheer
-1,24,complex
-1,24,critic
-1,24,direction
-1,24,event
-1,24,exercise
-1,24,friendship
-1,24,guide
-1,24,lack
-1,24,perform
-1,24,pressure
-1,24,probably
-1,24,public
-1,24,smart
-1,24,strike
-1,24,support
-1,24,term
-1,24,unite
-1,25,associate
-1,25,environment
-1,25,factory
-1,25,feature
-1,25,instance
-1,25,involve
-1,25,medicine
-1,25,mix
-1,25,organize
-1,25,period
-1,25,populate
-1,25,produce
-1,25,range
-1,25,recognize
-1,25,regular
-1,25,sign
-1,25,tip
-1,25,tradition
-1,25,trash
-1,25,wide
-1,26,advice
-1,26,along
-1,26,attention
-1,26,attract
-1,26,climb
-1,26,drop
-1,26,final
-1,26,further
-1,26,imply
-1,26,maintain
-1,26,neither
-1,26,otherwise
-1,26,physical
-1,26,prove
-1,26,react
-1,26,ride
-1,26,situated
-1,26,society
-1,26,standard
-1,26,suggest
-1,27,actually
-1,27,bite
-1,27,coast
-1,27,deal
-1,27,desert
-1,27,effective
-1,27,examine
-1,27,false
-1,27,figure out
-1,27,gift
-1,27,hunger
-1,27,imagine
-1,27,journey
-1,27,puzzle
-1,27,quite
-1,27,rather
-1,27,specific
-1,27,spider
-1,27,tour
-1,27,trip
-1,28,band
-1,28,barely
-1,28,boring
-1,28,cancel
-1,28,driveway
-1,28,garbage
-1,28,instrument
-1,28,list
-1,28,magic
-1,28,message
-1,28,notice
-1,28,own
-1,28,predict
-1,28,professor
-1,28,rush
-1,28,schedule
-1,28,share
-1,28,stage
-1,28,storm
-1,28,within
-1,29,burden
-1,29,compromise
-1,29,craft
-1,29,dive
-1,29,fragile
-1,29,half
-1,29,innocence
-1,29,lead
-1,29,meeting
-1,29,merge
-1,29,moderate
-1,29,overwhelm
-1,29,payment
-1,29,perception
-1,29,settle
-1,29,shiver
-1,29,sociable
-1,29,speed
-1,29,talkative
-1,29,usual
-1,30,above
-1,30,ahead
-1,30,amount
-1,30,belief
-1,30,center
-1,30,common
-1,30,cost
-1,30,demonstrate
-1,30,different
-1,30,evidence
-1,30,honesty
-1,30,idiom
-1,30,independent
-1,30,inside
-1,30,jail
-1,30,master
-1,30,memory
-1,30,pocket
-1,30,proper
-1,30,sale
-2,1,because
-2,1,east
-2,1,expensive
-2,1,flower
-2,1,garden
-2,1,holiday
-2,1,many
-2,1,million
-2,1,mountain
-2,1,place
-2,1,popular
-2,1,ski
-2,1,such
-2,1,total
-2,1,tower
-2,1,town
-2,1,train
-2,1,walk
-2,1,watch
-2,1,world
-2,2,anxious
-2,2,awful
-2,2,consist
-2,2,desire
-2,2,eager
-2,2,household
-2,2,intent
-2,2,landscape
-2,2,lift
-2,2,load
-2,2,lung
-2,2,motion
-2,2,pace
-2,2,polite
-2,2,possess
-2,2,rapidly
-2,2,remark
-2,2,seek
-2,2,shine
-2,2,spill
-2,3,arrow
-2,3,battle
-2,3,bow
-2,3,brave
-2,3,chief
-2,3,disadvantage
-2,3,enemy
-2,3,entrance
-2,3,hardly
-2,3,intend
-2,3,laughter
-2,3,log
-2,3,military
-2,3,obey
-2,3,secure
-2,3,steady
-2,3,trust
-2,3,twist
-2,3,unless
-2,3,weapon
-2,4,chest
-2,4,confidence
-2,4,consequence
-2,4,disaster
-2,4,disturb
-2,4,estimate
-2,4,honor
-2,4,impress
-2,4,narrow
-2,4,pale
-2,4,rough
-2,4,satisfy
-2,4,scream
-2,4,sensitive
-2,4,shade
-2,4,strength
-2,4,supplement
-2,4,terror
-2,4,threat
-2,4,victim
-2,5,ancestor
-2,5,angle
-2,5,boot
-2,5,border
-2,5,congratulate
-2,5,frame
-2,5,heaven
-2,5,incredible
-2,5,legend
-2,5,praise
-2,5,proceed
-2,5,pure
-2,5,relative
-2,5,senior
-2,5,silent
-2,5,sink
-2,5,superior
-2,5,surround
-2,5,thick
-2,5,wrap
-2,6,also
-2,6,automatically
-2,6,busy
-2,6,can
-2,6,clear
-2,6,close
-2,6,discuss
-2,6,feel
-2,6,listen
-2,6,meet
-2,6,music
-2,6,normal
-2,6,quiet
-2,6,relax
-2,6,sleep
-2,6,stress
-2,6,study
-2,6,talk
-2,6,work
-2,6,write
-2,7,basis
-2,7,biology
-2,7,cage
-2,7,colleague
-2,7,colony
-2,7,debate
-2,7,depart
-2,7,depress
-2,7,factual
-2,7,fascinate
-2,7,mission
-2,7,nevertheless
-2,7,occupation
-2,7,overseas
-2,7,persuade
-2,7,route
-2,7,ruins
-2,7,scholar
-2,7,significant
-2,7,volcano
-2,8,broad
-2,8,bush
-2,8,capable
-2,8,cheat
-2,8,concentrate
-2,8,conclude
-2,8,confident
-2,8,considerable
-2,8,convey
-2,8,definite
-2,8,delight
-2,8,destination
-2,8,edge
-2,8,instructions
-2,8,path
-2,8,resort
-2,8,shadow
-2,8,succeed
-2,8,suspect
-2,8,valley
-2,9,against
-2,9,beach
-2,9,damage
-2,9,discover
-2,9,emotion
-2,9,fix
-2,9,identify
-2,9,island
-2,9,ocean
-2,9,perhaps
-2,9,pleasant
-2,9,prevent
-2,9,rock
-2,9,save
-2,9,smile
-2,9,step
-2,9,still
-2,9,taste
-2,9,throw
-2,9,wave
-2,10,citizen
-2,10,council
-2,10,declare
-2,10,enormous
-2,10,extraordinary
-2,10,fog
-2,10,funeral
-2,10,giant
-2,10,impression
-2,10,intention
-2,10,mad
-2,10,ought
-2,10,resist
-2,10,reveal
-2,10,rid
-2,10,sword
-2,10,tale
-2,10,trap
-2,10,trial
-2,10,violent
-2,11,admission
-2,11,astronomy
-2,11,blame
-2,11,chemistry
-2,11,despite
-2,11,dinosaur
-2,11,exhibit
-2,11,fame
-2,11,forecast
-2,11,genius
-2,11,gentle
-2,11,geography
-2,11,interfere
-2,11,lightly
-2,11,principal
-2,11,row
-2,11,shelf
-2,11,spite
-2,11,super
-2,11,wet
-2,12,abuse
-2,12,afford
-2,12,bake
-2,12,bean
-2,12,candle
-2,12,convert
-2,12,debt
-2,12,decrease
-2,12,fault
-2,12,fund
-2,12,generous
-2,12,ingredient
-2,12,insist
-2,12,mess
-2,12,metal
-2,12,monitor
-2,12,oppose
-2,12,passive
-2,12,quantity
-2,12,sue
-2,13,adequate
-2,13,anxiety
-2,13,army
-2,13,billion
-2,13,carve
-2,13,consult
-2,13,emergency
-2,13,fortune
-2,13,guarantee
-2,13,initial
-2,13,intense
-2,13,lend
-2,13,peak
-2,13,potential
-2,13,pride
-2,13,proof
-2,13,quit
-2,13,spin
-2,13,tiny
-2,13,tutor
-2,14,apparent
-2,14,blind
-2,14,calculate
-2,14,chat
-2,14,commit
-2,14,compose
-2,14,dormitory
-2,14,exhaust
-2,14,greenhouse
-2,14,ignore
-2,14,obvious
-2,14,physics
-2,14,portion
-2,14,remind
-2,14,secretary
-2,14,severe
-2,14,talent
-2,14,thesis
-2,14,uniform
-2,14,vision
-2,15,absorb
-2,15,boss
-2,15,charitable
-2,15,committee
-2,15,contract
-2,15,crew
-2,15,devote
-2,15,dig
-2,15,dine
-2,15,donate
-2,15,double
-2,15,flavor
-2,15,foundation
-2,15,generation
-2,15,handle
-2,15,layer
-2,15,mud
-2,15,smooth
-2,15,soil
-2,15,unique
-2,16,academy
-2,16,ancient
-2,16,board
-2,16,century
-2,16,clue
-2,16,concert
-2,16,county
-2,16,dictionary
-2,16,exist
-2,16,flat
-2,16,gentleman
-2,16,hidden
-2,16,maybe
-2,16,officer
-2,16,original
-2,16,pound
-2,16,process
-2,16,publish
-2,16,theater
-2,16,wealth
-2,17,aim
-2,17,attach
-2,17,bet
-2,17,carriage
-2,17,classic
-2,17,commute
-2,17,confirm
-2,17,criticize
-2,17,differ
-2,17,expense
-2,17,formal
-2,17,height
-2,17,invent
-2,17,junior
-2,17,labor
-2,17,mechanic
-2,17,prime
-2,17,shift
-2,17,signal
-2,17,sincere
-2,18,ability
-2,18,agriculture
-2,18,cartoon
-2,18,ceiling
-2,18,convince
-2,18,curious
-2,18,delay
-2,18,diary
-2,18,element
-2,18,faith
-2,18,grain
-2,18,greet
-2,18,investigate
-2,18,joy
-2,18,label
-2,18,monk
-2,18,odd
-2,18,pause
-2,18,priest
-2,18,profession
-2,19,ball
-2,19,bottom
-2,19,company
-2,19,drink
-2,19,few
-2,19,line
-2,19,pet
-2,19,product
-2,19,responsible
-2,19,sell
-2,19,snake
-2,19,stand
-2,19,strange
-2,19,tea
-2,19,test
-2,19,they
-2,19,tongue
-2,19,type
-2,19,very
-2,19,wait
-2,20,accomplish
-2,20,approve
-2,20,approximate
-2,20,barrier
-2,20,detect
-2,20,duty
-2,20,elementary
-2,20,failure
-2,20,gradual
-2,20,immigrant
-2,20,insert
-2,20,instant
-2,20,poverty
-2,20,pretend
-2,20,rank
-2,20,recognition
-2,20,refrigerate
-2,20,rent
-2,20,retire
-2,20,statistic
-2,21,accident
-2,21,astronaut
-2,21,awake
-2,21,courage
-2,21,float
-2,21,grant
-2,21,gravity
-2,21,jewel
-2,21,miner
-2,21,mineral
-2,21,participate
-2,21,permission
-2,21,pour
-2,21,raw
-2,21,satellite
-2,21,scale
-2,21,skip
-2,21,stretch
-2,21,telescope
-2,21,underground
-2,22,alarm
-2,22,arrest
-2,22,award
-2,22,breed
-2,22,bucket
-2,22,contest
-2,22,convict
-2,22,festival
-2,22,garage
-2,22,journalist
-2,22,pup
-2,22,qualify
-2,22,repair
-2,22,resume
-2,22,rob
-2,22,slip
-2,22,somewhat
-2,22,stable
-2,22,tissue
-2,22,yard
-2,23,best
-2,23,card
-2,23,crowd
-2,23,day
-2,23,dish
-2,23,easy
-2,23,experience
-2,23,hotel
-2,23,hour
-2,23,light
-2,23,market
-2,23,plan
-2,23,price
-2,23,shop
-2,23,short
-2,23,station
-2,23,surprise
-2,23,system
-2,23,taxi
-2,23,two
-2,24,bath
-2,24,bend
-2,24,chew
-2,24,disabled
-2,24,fantastic
-2,24,fiction
-2,24,flag
-2,24,inspect
-2,24,journal
-2,24,liquid
-2,24,marvel
-2,24,overcome
-2,24,recall
-2,24,regret
-2,24,soul
-2,24,sufficient
-2,24,surgery
-2,24,tough
-2,24,tube
-2,24,value
-2,25,atom
-2,25,beautiful
-2,25,breadth
-2,25,comet
-2,25,cover
-2,25,despair
-2,25,form
-2,25,fragment
-2,25,galaxy
-2,25,gloom
-2,25,large
-2,25,moon
-2,25,radiate
-2,25,roam
-2,25,solitary
-2,25,spectrum
-2,25,sphere
-2,25,star
-2,25,status
-2,25,ugly
-2,26,accuse
-2,26,adjust
-2,26,amuse
-2,26,coral
-2,26,cotton
-2,26,crash
-2,26,deck
-2,26,engage
-2,26,firm
-2,26,fuel
-2,26,grand
-2,26,hurricane
-2,26,loss
-2,26,plain
-2,26,reef
-2,26,shut
-2,26,strict
-2,26,surf
-2,26,task
-2,26,zone
-2,27,apology
-2,27,bold
-2,27,bug
-2,27,capture
-2,27,duke
-2,27,expose
-2,27,guilty
-2,27,hire
-2,27,innocent
-2,27,language
-2,27,minister
-2,27,ordinary
-2,27,permanent
-2,27,preserve
-2,27,pronounce
-2,27,resemble
-2,27,symptom
-2,27,tobacco
-2,27,twin
-2,27,witch
-2,28,accompany
-2,28,bare
-2,28,branch
-2,28,breath
-2,28,bridge
-2,28,cast
-2,28,dare
-2,28,electronic
-2,28,inn
-2,28,net
-2,28,philosophy
-2,28,pot
-2,28,seed
-2,28,sharp
-2,28,sort
-2,28,subtract
-2,28,tight
-2,28,virtual
-2,28,weigh
-2,28,whisper
-2,29,abstract
-2,29,annual
-2,29,clay
-2,29,cloth
-2,29,curtain
-2,29,deserve
-2,29,feather
-2,29,fertile
-2,29,flood
-2,29,furniture
-2,29,grave
-2,29,ideal
-2,29,intelligence
-2,29,obtain
-2,29,religious
-2,29,romantic
-2,29,shell
-2,29,shore
-2,29,wheel
-2,29,wooden
-2,30,appliance
-2,30,basin
-2,30,broom
-2,30,caterpillar
-2,30,cupboard
-2,30,delicate
-2,30,emerge
-2,30,handicap
-2,30,hole
-2,30,hook
-2,30,hop
-2,30,laundry
-2,30,pursue
-2,30,reluctant
-2,30,sleeve
-2,30,spine
-2,30,stain
-2,30,strip
-2,30,swear
-2,30,swing
+book,unit,word,fa
+1,1,agree,موافق بودن
+1,1,alcohol,الکل
+1,1,arrive,رسیدن
+1,1,August,ماه اوت
+1,1,boat,قایق
+1,1,breakfast,صبحانه
+1,1,camera,دوربین
+1,1,capital,پایتخت؛ سرمایه
+1,1,catch,گرفتن
+1,1,duck,اردک
+1,1,enjoy,لذت بردن
+1,1,invite,دعوت کردن
+1,1,love,عشق، دوست داشتن
+1,1,month,ماه
+1,1,travel,سفر کردن
+1,1,typical,معمولی، نمونه
+1,1,visit,بازدید کردن
+1,1,weather,آب‌وهوا
+1,1,week,هفته
+1,1,wine,شراب
+1,2,adventure,ماجراجویی
+1,2,approach,نزدیک شدن؛ رویکرد
+1,2,carefully,با دقت
+1,2,chemical,شیمیایی
+1,2,create,آفریدن، ایجاد کردن
+1,2,evil,شرور، شر
+1,2,experiment,آزمایش
+1,2,kill,کشتن
+1,2,laboratory,آزمایشگاه
+1,2,laugh,خندیدن
+1,2,loud,بلند (صدا)
+1,2,nervous,عصبی
+1,2,noise,سر و صدا
+1,2,project,پروژه
+1,2,scare,ترساندن
+1,2,secret,راز
+1,2,sense,حس
+1,2,shout,فریاد زدن
+1,2,smell,بو
+1,2,terrible,وحشتناک
+1,2,worse,بدتر
+1,3,alien,بیگانه، موجود فضایی
+1,3,among,میان، در بین
+1,3,chart,نمودار
+1,3,cloud,ابر
+1,3,describe,توصیف کردن
+1,3,ever,تا به حال
+1,3,fail,شکست خوردن، مردود شدن
+1,3,grade,نمره، کلاس
+1,3,instead,به‌جای
+1,3,library,کتابخانه
+1,3,photograph,عکس
+1,3,planet,سیاره
+1,3,report,گزارش
+1,3,several,چند
+1,3,shape,شکل
+1,3,solve,حل کردن
+1,3,suddenly,ناگهان
+1,3,suppose,فرض کردن
+1,3,understand,فهمیدن
+1,3,view,دیدگاه، منظره
+1,4,appropriate,مناسب
+1,4,avoid,اجتناب کردن
+1,4,behave,رفتار کردن
+1,4,calm,آرام
+1,4,concern,نگرانی
+1,4,content,محتوا
+1,4,expect,انتظار داشتن
+1,4,frequently,اغلب، مکرراً
+1,4,habit,عادت
+1,4,instruct,آموزش دادن، دستور دادن
+1,4,issue,مسئله، موضوع
+1,4,none,هیچ‌کدام
+1,4,patient,بیمار؛ صبور
+1,4,positive,مثبت
+1,4,punish,مجازات کردن
+1,4,represent,نمایندگی کردن
+1,4,shake,تکان دادن
+1,4,spread,پخش شدن، گسترش دادن
+1,4,stroll,قدم زدن
+1,4,village,روستا
+1,5,active,فعال
+1,5,adult,بزرگسال
+1,5,age,سن، عصر
+1,5,bad,بد
+1,5,balance,تعادل
+1,5,bike,دوچرخه
+1,5,choose,انتخاب کردن
+1,5,doctor,دکتر
+1,5,during,در طول
+1,5,football,فوتبال
+1,5,fun,سرگرمی، تفریح
+1,5,game,بازی
+1,5,golf,گلف
+1,5,heart,قلب
+1,5,increase,افزایش
+1,5,kilometer,کیلومتر
+1,5,life,زندگی
+1,5,often,اغلب
+1,5,plenty,فراوانی
+1,5,weight,وزن
+1,6,apart,جدا، دور از هم
+1,6,attribute,ویژگی
+1,6,bilingual,دوزبانه
+1,6,completely,کاملاً
+1,6,dash,دویدن سریع، شتافتن
+1,6,disgust,انزجار
+1,6,fashionable,مد روز
+1,6,foreign,خارجی
+1,6,gulf,خلیج
+1,6,mirror,آینه
+1,6,natural,طبیعی
+1,6,nowadays,امروزه
+1,6,participant,شرکت‌کننده
+1,6,ritual,آیین
+1,6,spoken,گفتاری، شفاهی
+1,6,sport,ورزش
+1,6,surprised,متعجب
+1,6,tense,پرتنش، منقبض
+1,6,totally,کاملاً
+1,6,vague,مبهم
+1,7,allow,اجازه دادن
+1,7,announce,اعلام کردن
+1,7,beside,کنار
+1,7,challenge,چالش
+1,7,claim,ادعا کردن
+1,7,condition,شرایط، وضعیت
+1,7,contribute,مشارکت کردن، سهیم بودن
+1,7,difference,تفاوت
+1,7,divide,تقسیم کردن
+1,7,expert,متخصص
+1,7,famous,مشهور
+1,7,force,نیرو؛ مجبور کردن
+1,7,harm,آسیب
+1,7,lay,گذاشتن، قرار دادن
+1,7,peace,صلح
+1,7,prince,شاهزاده
+1,7,protect,محافظت کردن
+1,7,sudden,ناگهانی
+1,7,therefore,بنابراین
+1,8,accept,پذیرفتن
+1,8,arrange,ترتیب دادن
+1,8,attend,حضور یافتن
+1,8,chase,تعقیب کردن
+1,8,contrast,تضاد
+1,8,encourage,تشویق کردن
+1,8,familiar,آشنا
+1,8,grab,قاپیدن، چنگ زدن
+1,8,hang,آویزان کردن
+1,8,huge,عظیم
+1,8,necessary,ضروری
+1,8,pattern,الگو
+1,8,propose,پیشنهاد دادن
+1,8,purpose,هدف
+1,8,release,آزاد کردن، منتشر کردن
+1,8,require,نیاز داشتن، الزام کردن
+1,8,satisfied,راضی
+1,8,single,مجرد، تکی
+1,8,tear,اشک؛ پاره کردن
+1,8,theory,نظریه
+1,9,animal,حیوان
+1,9,bus,اتوبوس
+1,9,cat,گربه
+1,9,command,دستور
+1,9,depend,وابسته بودن
+1,9,dog,سگ
+1,9,door,در
+1,9,friend,دوست
+1,9,hear,شنیدن
+1,9,help,کمک
+1,9,horse,اسب
+1,9,hospital,بیمارستان
+1,9,leg,پا
+1,9,medical,پزشکی
+1,9,open,باز
+1,9,pull,کشیدن
+1,9,rabbit,خرگوش
+1,9,school,مدرسه
+1,9,see,دیدن
+1,9,service,خدمت
+1,10,benefit,سود، فایده
+1,10,certain,مطمئن؛ معین
+1,10,chance,شانس، فرصت
+1,10,effect,تأثیر
+1,10,essential,ضروری
+1,10,far,دور
+1,10,focus,تمرکز
+1,10,function,عملکرد، کارکرد
+1,10,grass,علف، چمن
+1,10,guard,نگهبان
+1,10,image,تصویر
+1,10,immediate,فوری
+1,10,primary,اصلی، اولیه
+1,10,proud,سربلند، مغرور
+1,10,remain,باقی ماندن
+1,10,rest,استراحت؛ باقی‌مانده
+1,10,separate,جدا کردن
+1,10,site,مکان، سایت
+1,10,tail,دم
+1,10,trouble,مشکل، دردسر
+1,11,advertise,تبلیغ کردن
+1,11,aware,آگاه
+1,11,battery,باتری
+1,11,black,سیاه
+1,11,city,شهر
+1,11,clean,تمیز
+1,11,country,کشور
+1,11,develop,توسعه دادن
+1,11,electric,برقی
+1,11,eventually,سرانجام
+1,11,fact,واقعیت
+1,11,glass,شیشه، لیوان
+1,11,history,تاریخ
+1,11,nature,طبیعت
+1,11,never,هرگز
+1,11,people,مردم
+1,11,plastic,پلاستیک
+1,11,problem,مشکل
+1,11,street,خیابان
+1,11,think,فکر کردن
+1,12,alone,تنها
+1,12,apartment,آپارتمان
+1,12,article,مقاله
+1,12,artist,هنرمند
+1,12,attitude,نگرش
+1,12,beauty,زیبایی
+1,12,compare,مقایسه کردن
+1,12,judge,قاضی؛ قضاوت کردن
+1,12,magazine,مجله
+1,12,material,مواد، مصالح
+1,12,meal,وعده غذایی
+1,12,method,روش
+1,12,neighbor,همسایه
+1,12,professional,حرفه‌ای
+1,12,profit,سود
+1,12,quality,کیفیت
+1,12,space,فضا
+1,12,stair,پله
+1,12,symbol,نماد
+1,12,thin,لاغر، نازک
+1,13,accounting,حسابداری
+1,13,appeal,جذابیت؛ درخواست
+1,13,assume,فرض کردن
+1,13,borrow,قرض گرفتن
+1,13,client,مشتری، موکل
+1,13,downtown,مرکز شهر
+1,13,dull,کسل‌کننده؛ کدر
+1,13,embarrass,شرمنده کردن
+1,13,fare,کرایه
+1,13,former,سابق
+1,13,found,تأسیس کردن
+1,13,invest,سرمایه‌گذاری کردن
+1,13,loan,وام
+1,13,practical,عملی
+1,13,quarter,ربع
+1,13,salary,حقوق
+1,13,scholarship,بورسیه
+1,13,temporary,موقت
+1,13,treasure,گنج
+1,13,urge,اصرار کردن؛ میل شدید
+1,14,coach,مربی
+1,14,control,کنترل
+1,14,description,توصیف
+1,14,direct,مستقیم
+1,14,exam,امتحان
+1,14,example,مثال
+1,14,limit,محدودیت
+1,14,local,محلی
+1,14,magical,جادویی
+1,14,mail,پست
+1,14,novel,رمان
+1,14,outline,طرح کلی
+1,14,poet,شاعر
+1,14,print,چاپ کردن
+1,14,scene,صحنه
+1,14,sheet,ورق، ملافه
+1,14,silly,احمقانه
+1,14,store,فروشگاه؛ ذخیره کردن
+1,14,suffer,رنج بردن
+1,14,technology,فناوری
+1,15,across,آن‌طرف، در عرض
+1,15,breathe,نفس کشیدن
+1,15,characteristic,ویژگی
+1,15,consume,مصرف کردن
+1,15,excite,هیجان‌زده کردن
+1,15,extremely,بی‌نهایت، به‌شدت
+1,15,fear,ترس
+1,15,fortunate,خوش‌شانس
+1,15,happen,اتفاق افتادن
+1,15,length,طول
+1,15,mistake,اشتباه
+1,15,observe,مشاهده کردن
+1,15,opportunity,فرصت
+1,15,prize,جایزه
+1,15,race,مسابقه دو، نژاد
+1,15,realize,متوجه شدن
+1,15,respond,پاسخ دادن
+1,15,risk,ریسک
+1,15,wonder,تعجب کردن؛ کنجکاو بودن
+1,15,yet,هنوز، با این حال
+1,16,art,هنر
+1,16,book,کتاب
+1,16,clothes,لباس
+1,16,community,جامعه، اجتماع
+1,16,December,ماه دسامبر
+1,16,dinner,شام
+1,16,end,پایان
+1,16,exchange,مبادله
+1,16,family,خانواده
+1,16,from,از
+1,16,green,سبز
+1,16,home,خانه
+1,16,January,ماه ژانویه
+1,16,red,قرمز
+1,16,seven,هفت
+1,16,start,شروع کردن
+1,16,together,با هم
+1,16,university,دانشگاه
+1,16,wear,پوشیدن
+1,16,year,سال
+1,17,appreciate,قدردانی کردن
+1,17,available,در دسترس
+1,17,beat,شکست دادن، زدن
+1,17,bright,روشن، درخشان
+1,17,celebrate,جشن گرفتن
+1,17,decide,تصمیم گرفتن
+1,17,disappear,ناپدید شدن
+1,17,else,دیگر، غیر از آن
+1,17,fair,منصفانه؛ نمایشگاه
+1,17,flow,جریان داشتن
+1,17,forward,به جلو
+1,17,hill,تپه
+1,17,level,سطح
+1,17,lone,تنها
+1,17,puddle,گودال آب
+1,17,response,پاسخ
+1,17,season,فصل
+1,17,solution,راه‌حل
+1,17,waste,هدر دادن؛ زباله
+1,17,whether,آیا
+1,18,always,همیشه
+1,18,ask,پرسیدن
+1,18,banana,موز
+1,18,bread,نان
+1,18,cake,کیک
+1,18,carrot,هویج
+1,18,chicken,مرغ
+1,18,chocolate,شکلات
+1,18,contain,شامل بودن
+1,18,delicious,خوشمزه
+1,18,diet,رژیم غذایی
+1,18,eat,خوردن
+1,18,food,غذا
+1,18,fruit,میوه
+1,18,great,عالی، بزرگ
+1,18,health,سلامتی
+1,18,recipe,دستور پخت
+1,18,restaurant,رستوران
+1,18,special,ویژه
+1,18,water,آب
+1,19,alive,زنده
+1,19,bone,استخوان
+1,19,bother,مزاحم شدن
+1,19,captain,کاپیتان، ناخدا
+1,19,conclusion,نتیجه‌گیری
+1,19,doubt,تردید
+1,19,explore,کاوش کردن
+1,19,glad,خوشحال
+1,19,however,با این حال
+1,19,injustice,بی‌عدالتی
+1,19,international,بین‌المللی
+1,19,lawyer,وکیل
+1,19,mention,ذکر کردن
+1,19,old,قدیمی، پیر
+1,19,policy,سیاست، خط‌مشی
+1,19,social,اجتماعی
+1,19,speech,سخنرانی
+1,19,staff,کارکنان
+1,19,toward,به سمت
+1,19,wood,چوب
+1,20,achieve,به دست آوردن، موفق شدن
+1,20,advise,توصیه کردن
+1,20,already,قبلاً، از پیش
+1,20,basic,اساسی، ابتدایی
+1,20,bit,کمی، ذره
+1,20,consider,در نظر گرفتن
+1,20,destroy,نابود کردن
+1,20,entertain,سرگرم کردن
+1,20,extra,اضافی
+1,20,goal,هدف
+1,20,lie,دروغ؛ دراز کشیدن
+1,20,meat,گوشت
+1,20,opinion,نظر
+1,20,real,واقعی
+1,20,reflect,منعکس کردن، فکر کردن
+1,20,regard,در نظر گرفتن
+1,20,serve,خدمت کردن، سرو کردن
+1,20,vegetable,سبزی
+1,20,war,جنگ
+1,20,worth,ارزش داشتن
+1,21,appear,ظاهر شدن
+1,21,base,پایه، اساس
+1,21,brain,مغز
+1,21,career,شغل، حرفه
+1,21,clerk,کارمند، فروشنده
+1,21,effort,تلاش
+1,21,enter,وارد شدن
+1,21,excellent,عالی
+1,21,hero,قهرمان
+1,21,hurry,عجله کردن
+1,21,inform,آگاه کردن
+1,21,later,بعداً
+1,21,leave,ترک کردن
+1,21,locate,مکان‌یابی کردن
+1,21,nurse,پرستار
+1,21,operation,عمل جراحی، عملیات
+1,21,pain,درد
+1,21,refuse,رد کردن
+1,21,though,اگرچه
+1,21,various,گوناگون
+1,22,actual,واقعی
+1,22,amaze,شگفت‌زده کردن
+1,22,charge,هزینه گرفتن؛ شارژ کردن
+1,22,comfort,آسایش، راحتی
+1,22,contact,تماس
+1,22,customer,مشتری
+1,22,deliver,تحویل دادن
+1,22,earn,به دست آوردن (درآمد)
+1,22,gate,دروازه
+1,22,include,شامل شدن
+1,22,manage,مدیریت کردن
+1,22,mystery,راز، معما
+1,22,occur,رخ دادن
+1,22,opposite,مخالف، روبه‌رو
+1,22,plate,بشقاب
+1,22,receive,دریافت کردن
+1,22,reward,پاداش
+1,22,set,قرار دادن؛ مجموعه
+1,22,steal,دزدیدن
+1,22,thief,دزد
+1,23,advance,پیشرفت، پیشروی
+1,23,athlete,ورزشکار
+1,23,average,میانگین
+1,23,behavior,رفتار
+1,23,behind,پشت
+1,23,course,دوره، مسیر
+1,23,lower,پایین‌تر
+1,23,match,مسابقه؛ جور بودن
+1,23,member,عضو
+1,23,mental,ذهنی
+1,23,passenger,مسافر
+1,23,personality,شخصیت
+1,23,poem,شعر
+1,23,pole,قطب، میله
+1,23,remove,برداشتن، حذف کردن
+1,23,safety,ایمنی
+1,23,shoot,شلیک کردن
+1,23,sound,صدا
+1,23,swim,شنا کردن
+1,23,web,تار، وب
+1,24,block,مسدود کردن؛ بلوک
+1,24,bury,دفن کردن
+1,24,cheer,تشویق کردن
+1,24,complex,پیچیده
+1,24,critic,منتقد
+1,24,direction,جهت
+1,24,event,رویداد
+1,24,exercise,ورزش، تمرین
+1,24,friendship,دوستی
+1,24,guide,راهنما
+1,24,lack,کمبود
+1,24,perform,اجرا کردن
+1,24,pressure,فشار
+1,24,probably,احتمالاً
+1,24,public,عمومی
+1,24,smart,باهوش
+1,24,strike,اعتصاب؛ ضربه زدن
+1,24,support,حمایت کردن
+1,24,term,اصطلاح، ترم
+1,24,unite,متحد کردن
+1,25,associate,مرتبط کردن؛ همکار
+1,25,environment,محیط زیست
+1,25,factory,کارخانه
+1,25,feature,ویژگی
+1,25,instance,نمونه، مورد
+1,25,involve,درگیر کردن، شامل شدن
+1,25,medicine,دارو، پزشکی
+1,25,mix,مخلوط کردن
+1,25,organize,سازمان‌دهی کردن
+1,25,period,دوره
+1,25,populate,ساکن شدن در
+1,25,produce,تولید کردن
+1,25,range,دامنه، گستره
+1,25,recognize,شناختن
+1,25,regular,منظم
+1,25,sign,علامت؛ امضا کردن
+1,25,tip,انعام، نکته
+1,25,tradition,سنت
+1,25,trash,زباله
+1,25,wide,پهن
+1,26,advice,توصیه، نصیحت
+1,26,along,در امتداد، همراه
+1,26,attention,توجه
+1,26,attract,جذب کردن
+1,26,climb,بالا رفتن
+1,26,drop,افتادن؛ رها کردن
+1,26,final,نهایی
+1,26,further,بیشتر، دورتر
+1,26,imply,دلالت کردن، اشاره داشتن
+1,26,maintain,حفظ کردن، نگه داشتن
+1,26,neither,هیچ‌کدام
+1,26,otherwise,در غیر این صورت
+1,26,physical,جسمی، فیزیکی
+1,26,prove,ثابت کردن
+1,26,react,واکنش نشان دادن
+1,26,ride,سوار شدن
+1,26,situated,واقع شده
+1,26,society,جامعه
+1,26,standard,استاندارد
+1,26,suggest,پیشنهاد کردن
+1,27,actually,در واقع
+1,27,bite,گاز گرفتن
+1,27,coast,ساحل
+1,27,deal,معامله
+1,27,desert,بیابان
+1,27,effective,مؤثر
+1,27,examine,بررسی کردن
+1,27,false,نادرست
+1,27,figure out,فهمیدن، پی بردن
+1,27,gift,هدیه
+1,27,hunger,گرسنگی
+1,27,imagine,تصور کردن
+1,27,journey,سفر
+1,27,puzzle,پازل، معما
+1,27,quite,کاملاً، نسبتاً
+1,27,rather,نسبتاً
+1,27,specific,خاص، مشخص
+1,27,spider,عنکبوت
+1,27,tour,تور، گشت
+1,27,trip,سفر کوتاه
+1,28,band,گروه موسیقی، نوار
+1,28,barely,به‌سختی
+1,28,boring,خسته‌کننده
+1,28,cancel,لغو کردن
+1,28,driveway,مسیر ورودی خانه
+1,28,garbage,زباله
+1,28,instrument,ابزار، آلت موسیقی
+1,28,list,فهرست
+1,28,magic,جادو
+1,28,message,پیام
+1,28,notice,متوجه شدن
+1,28,own,داشتن؛ مال خود
+1,28,predict,پیش‌بینی کردن
+1,28,professor,استاد دانشگاه
+1,28,rush,عجله کردن
+1,28,schedule,برنامه زمانی
+1,28,share,به اشتراک گذاشتن
+1,28,stage,مرحله، صحنه
+1,28,storm,طوفان
+1,28,within,درون، ظرف
+1,29,burden,بار سنگین
+1,29,compromise,سازش
+1,29,craft,صنعت دستی
+1,29,dive,شیرجه زدن
+1,29,fragile,شکننده
+1,29,half,نیم، نصف
+1,29,innocence,بی‌گناهی
+1,29,lead,رهبری کردن
+1,29,meeting,جلسه
+1,29,merge,ادغام شدن
+1,29,moderate,متوسط، معتدل
+1,29,overwhelm,مغلوب کردن، غرق کردن
+1,29,payment,پرداخت
+1,29,perception,درک، برداشت
+1,29,settle,ساکن شدن، حل کردن
+1,29,shiver,لرزیدن
+1,29,sociable,معاشرتی
+1,29,speed,سرعت
+1,29,talkative,پرحرف
+1,29,usual,معمول
+1,30,above,بالای، بالاتر از
+1,30,ahead,جلو، پیش رو
+1,30,amount,مقدار
+1,30,belief,باور
+1,30,center,مرکز
+1,30,common,رایج، مشترک
+1,30,cost,هزینه
+1,30,demonstrate,نشان دادن، اثبات کردن
+1,30,different,متفاوت
+1,30,evidence,شواهد، مدرک
+1,30,honesty,صداقت
+1,30,idiom,اصطلاح
+1,30,independent,مستقل
+1,30,inside,داخل
+1,30,jail,زندان
+1,30,master,استاد؛ تسلط یافتن
+1,30,memory,حافظه، خاطره
+1,30,pocket,جیب
+1,30,proper,مناسب، درست
+1,30,sale,فروش
+2,1,because,چون
+2,1,east,شرق
+2,1,expensive,گران
+2,1,flower,گل
+2,1,garden,باغ
+2,1,holiday,تعطیلات
+2,1,many,بسیار
+2,1,million,میلیون
+2,1,mountain,کوه
+2,1,place,مکان
+2,1,popular,محبوب
+2,1,ski,اسکی
+2,1,such,چنین
+2,1,total,مجموع
+2,1,tower,برج
+2,1,town,شهر کوچک
+2,1,train,قطار؛ آموزش دادن
+2,1,walk,راه رفتن
+2,1,watch,تماشا کردن؛ ساعت مچی
+2,1,world,جهان
+2,2,anxious,مضطرب
+2,2,awful,افتضاح، وحشتناک
+2,2,consist,تشکیل شدن
+2,2,desire,میل، آرزو
+2,2,eager,مشتاق
+2,2,household,خانوار
+2,2,intent,قصد
+2,2,landscape,منظره
+2,2,lift,بلند کردن
+2,2,load,بار
+2,2,lung,ریه
+2,2,motion,حرکت
+2,2,pace,سرعت، گام
+2,2,polite,مؤدب
+2,2,possess,داشتن، مالک بودن
+2,2,rapidly,به‌سرعت
+2,2,remark,اظهار نظر
+2,2,seek,جستجو کردن
+2,2,shine,درخشیدن
+2,2,spill,ریختن (مایع)
+2,3,arrow,تیر، پیکان
+2,3,battle,نبرد
+2,3,bow,تعظیم کردن؛ کمان
+2,3,brave,شجاع
+2,3,chief,رئیس؛ اصلی
+2,3,disadvantage,عیب، نقطه ضعف
+2,3,enemy,دشمن
+2,3,entrance,ورودی
+2,3,hardly,به‌سختی
+2,3,intend,قصد داشتن
+2,3,laughter,خنده
+2,3,log,کنده درخت؛ ثبت کردن
+2,3,military,نظامی
+2,3,obey,اطاعت کردن
+2,3,secure,امن
+2,3,steady,ثابت، پایدار
+2,3,trust,اعتماد
+2,3,twist,پیچاندن
+2,3,unless,مگر اینکه
+2,3,weapon,سلاح
+2,4,chest,سینه، صندوق
+2,4,confidence,اعتماد به نفس
+2,4,consequence,پیامد
+2,4,disaster,فاجعه
+2,4,disturb,مزاحم شدن
+2,4,estimate,برآورد کردن
+2,4,honor,افتخار
+2,4,impress,تحت تأثیر قرار دادن
+2,4,narrow,باریک
+2,4,pale,رنگ‌پریده
+2,4,rough,خشن، زبر
+2,4,satisfy,راضی کردن
+2,4,scream,جیغ زدن
+2,4,sensitive,حساس
+2,4,shade,سایه
+2,4,strength,قدرت
+2,4,supplement,مکمل
+2,4,terror,وحشت
+2,4,threat,تهدید
+2,4,victim,قربانی
+2,5,ancestor,نیاکان، جد
+2,5,angle,زاویه
+2,5,boot,چکمه
+2,5,border,مرز
+2,5,congratulate,تبریک گفتن
+2,5,frame,قاب
+2,5,heaven,بهشت
+2,5,incredible,باورنکردنی
+2,5,legend,افسانه
+2,5,praise,تحسین کردن
+2,5,proceed,ادامه دادن
+2,5,pure,خالص
+2,5,relative,خویشاوند؛ نسبی
+2,5,senior,ارشد
+2,5,silent,ساکت
+2,5,sink,غرق شدن؛ سینک
+2,5,superior,برتر
+2,5,surround,احاطه کردن
+2,5,thick,ضخیم
+2,5,wrap,پیچیدن
+2,6,also,همچنین
+2,6,automatically,به‌طور خودکار
+2,6,busy,مشغول
+2,6,can,توانستن؛ قوطی
+2,6,clear,روشن، شفاف
+2,6,close,نزدیک؛ بستن
+2,6,discuss,بحث کردن
+2,6,feel,احساس کردن
+2,6,listen,گوش دادن
+2,6,meet,ملاقات کردن
+2,6,music,موسیقی
+2,6,normal,عادی
+2,6,quiet,آرام، ساکت
+2,6,relax,آرامش یافتن
+2,6,sleep,خوابیدن
+2,6,stress,استرس
+2,6,study,مطالعه کردن
+2,6,talk,صحبت کردن
+2,6,work,کار
+2,6,write,نوشتن
+2,7,basis,پایه، اساس
+2,7,biology,زیست‌شناسی
+2,7,cage,قفس
+2,7,colleague,همکار
+2,7,colony,مستعمره
+2,7,debate,بحث، مناظره
+2,7,depart,حرکت کردن، عزیمت کردن
+2,7,depress,افسرده کردن
+2,7,factual,واقعی، مبتنی بر واقعیت
+2,7,fascinate,مجذوب کردن
+2,7,mission,مأموریت
+2,7,nevertheless,با این حال
+2,7,occupation,شغل
+2,7,overseas,ماورای دریا، خارج از کشور
+2,7,persuade,متقاعد کردن
+2,7,route,مسیر
+2,7,ruins,خرابه‌ها
+2,7,scholar,دانشمند
+2,7,significant,مهم، معنادار
+2,7,volcano,آتشفشان
+2,8,broad,پهن، گسترده
+2,8,bush,بوته
+2,8,capable,توانا
+2,8,cheat,تقلب کردن
+2,8,concentrate,تمرکز کردن
+2,8,conclude,نتیجه گرفتن
+2,8,confident,مطمئن، با اعتماد به نفس
+2,8,considerable,قابل توجه
+2,8,convey,منتقل کردن
+2,8,definite,قطعی
+2,8,delight,لذت
+2,8,destination,مقصد
+2,8,edge,لبه
+2,8,instructions,دستورالعمل
+2,8,path,مسیر
+2,8,resort,مکان تفریحی
+2,8,shadow,سایه (سیاهی)
+2,8,succeed,موفق شدن
+2,8,suspect,مظنون؛ مشکوک بودن
+2,8,valley,دره
+2,9,against,علیه
+2,9,beach,ساحل
+2,9,damage,خسارت، آسیب
+2,9,discover,کشف کردن
+2,9,emotion,احساس
+2,9,fix,تعمیر کردن
+2,9,identify,شناسایی کردن
+2,9,island,جزیره
+2,9,ocean,اقیانوس
+2,9,perhaps,شاید
+2,9,pleasant,دلپذیر
+2,9,prevent,جلوگیری کردن
+2,9,rock,سنگ
+2,9,save,ذخیره کردن، نجات دادن
+2,9,smile,لبخند
+2,9,step,قدم
+2,9,still,هنوز؛ ساکن
+2,9,taste,مزه
+2,9,throw,پرتاب کردن
+2,9,wave,موج
+2,10,citizen,شهروند
+2,10,council,شورا
+2,10,declare,اعلام کردن
+2,10,enormous,بسیار بزرگ
+2,10,extraordinary,خارق‌العاده
+2,10,fog,مه
+2,10,funeral,مراسم تدفین
+2,10,giant,غول‌پیکر
+2,10,impression,تأثیر، برداشت
+2,10,intention,نیت
+2,10,mad,دیوانه، عصبانی
+2,10,ought,باید (توصیه)
+2,10,resist,مقاومت کردن
+2,10,reveal,آشکار کردن
+2,10,rid,خلاص کردن
+2,10,sword,شمشیر
+2,10,tale,قصه
+2,10,trap,تله
+2,10,trial,محاکمه؛ آزمایش
+2,10,violent,خشن
+2,11,admission,پذیرش، ورود
+2,11,astronomy,نجوم
+2,11,blame,سرزنش کردن
+2,11,chemistry,شیمی
+2,11,despite,با وجود
+2,11,dinosaur,دایناسور
+2,11,exhibit,به نمایش گذاشتن
+2,11,fame,شهرت
+2,11,forecast,پیش‌بینی
+2,11,genius,نابغه
+2,11,gentle,ملایم
+2,11,geography,جغرافیا
+2,11,interfere,دخالت کردن
+2,11,lightly,به‌آرامی، سبک
+2,11,principal,مدیر مدرسه؛ اصلی
+2,11,row,ردیف
+2,11,shelf,قفسه
+2,11,spite,کینه
+2,11,super,عالی، فوق‌العاده
+2,11,wet,خیس
+2,12,abuse,سوءاستفاده، آزار
+2,12,afford,از عهده (هزینه) برآمدن
+2,12,bake,پختن (در فر)
+2,12,bean,لوبیا
+2,12,candle,شمع
+2,12,convert,تبدیل کردن
+2,12,debt,بدهی
+2,12,decrease,کاهش
+2,12,fault,تقصیر
+2,12,fund,صندوق، بودجه
+2,12,generous,بخشنده
+2,12,ingredient,ماده تشکیل‌دهنده
+2,12,insist,اصرار کردن
+2,12,mess,بی‌نظمی
+2,12,metal,فلز
+2,12,monitor,مانیتور؛ نظارت کردن
+2,12,oppose,مخالفت کردن
+2,12,passive,منفعل
+2,12,quantity,مقدار
+2,12,sue,شکایت کردن
+2,13,adequate,کافی
+2,13,anxiety,اضطراب
+2,13,army,ارتش
+2,13,billion,میلیارد
+2,13,carve,کنده‌کاری کردن، حکاکی کردن
+2,13,consult,مشورت کردن
+2,13,emergency,اضطراری
+2,13,fortune,ثروت، بخت
+2,13,guarantee,ضمانت
+2,13,initial,اولیه
+2,13,intense,شدید
+2,13,lend,قرض دادن
+2,13,peak,قله
+2,13,potential,بالقوه؛ پتانسیل
+2,13,pride,غرور
+2,13,proof,مدرک
+2,13,quit,ترک کردن
+2,13,spin,چرخیدن
+2,13,tiny,ریز
+2,13,tutor,معلم خصوصی
+2,14,apparent,آشکار
+2,14,blind,نابینا
+2,14,calculate,محاسبه کردن
+2,14,chat,گپ زدن
+2,14,commit,مرتکب شدن، متعهد شدن
+2,14,compose,ساختن، تصنیف کردن
+2,14,dormitory,خوابگاه
+2,14,exhaust,خسته کردن، تمام کردن
+2,14,greenhouse,گلخانه
+2,14,ignore,نادیده گرفتن
+2,14,obvious,آشکار
+2,14,physics,فیزیک
+2,14,portion,بخش، سهم
+2,14,remind,یادآوری کردن
+2,14,secretary,منشی
+2,14,severe,شدید
+2,14,talent,استعداد
+2,14,thesis,پایان‌نامه
+2,14,uniform,یونیفرم
+2,14,vision,بینایی، دید
+2,15,absorb,جذب کردن
+2,15,boss,رئیس
+2,15,charitable,خیرخواه
+2,15,committee,کمیته
+2,15,contract,قرارداد
+2,15,crew,خدمه
+2,15,devote,اختصاص دادن
+2,15,dig,کندن
+2,15,dine,شام خوردن
+2,15,donate,اهدا کردن
+2,15,double,دو برابر
+2,15,flavor,طعم
+2,15,foundation,بنیاد، پایه
+2,15,generation,نسل
+2,15,handle,دسته؛ اداره کردن
+2,15,layer,لایه
+2,15,mud,گل
+2,15,smooth,صاف، نرم
+2,15,soil,خاک
+2,15,unique,منحصربه‌فرد
+2,16,academy,آکادمی
+2,16,ancient,باستانی
+2,16,board,تخته؛ هیئت مدیره
+2,16,century,قرن
+2,16,clue,سرنخ
+2,16,concert,کنسرت
+2,16,county,شهرستان
+2,16,dictionary,فرهنگ لغت
+2,16,exist,وجود داشتن
+2,16,flat,صاف، تخت
+2,16,gentleman,آقا، مرد محترم
+2,16,hidden,پنهان
+2,16,maybe,شاید
+2,16,officer,افسر، مأمور
+2,16,original,اصلی، اصیل
+2,16,pound,پوند؛ کوبیدن
+2,16,process,فرایند
+2,16,publish,منتشر کردن
+2,16,theater,تئاتر
+2,16,wealth,ثروت
+2,17,aim,هدف؛ نشانه رفتن
+2,17,attach,متصل کردن
+2,17,bet,شرط بستن
+2,17,carriage,کالسکه
+2,17,classic,کلاسیک
+2,17,commute,رفت‌وآمد کردن
+2,17,confirm,تأیید کردن
+2,17,criticize,انتقاد کردن
+2,17,differ,متفاوت بودن
+2,17,expense,هزینه
+2,17,formal,رسمی
+2,17,height,ارتفاع
+2,17,invent,اختراع کردن
+2,17,junior,کوچک‌تر، جوان‌تر
+2,17,labor,کار، نیروی کار
+2,17,mechanic,مکانیک
+2,17,prime,اصلی، نخست
+2,17,shift,تغییر مکان دادن؛ نوبت کاری
+2,17,signal,سیگنال
+2,17,sincere,صادق
+2,18,ability,توانایی
+2,18,agriculture,کشاورزی
+2,18,cartoon,کارتون
+2,18,ceiling,سقف
+2,18,convince,متقاعد کردن
+2,18,curious,کنجکاو
+2,18,delay,تأخیر
+2,18,diary,خاطرات روزانه
+2,18,element,عنصر
+2,18,faith,ایمان
+2,18,grain,دانه، غله
+2,18,greet,احوالپرسی کردن
+2,18,investigate,تحقیق کردن
+2,18,joy,شادی
+2,18,label,برچسب
+2,18,monk,راهب
+2,18,odd,عجیب، فرد
+2,18,pause,مکث
+2,18,priest,کشیش
+2,18,profession,حرفه
+2,19,ball,توپ
+2,19,bottom,ته، پایین
+2,19,company,شرکت
+2,19,drink,نوشیدن
+2,19,few,تعداد کمی
+2,19,line,خط
+2,19,pet,حیوان خانگی
+2,19,product,محصول
+2,19,responsible,مسئول
+2,19,sell,فروختن
+2,19,snake,مار
+2,19,stand,ایستادن
+2,19,strange,عجیب
+2,19,tea,چای
+2,19,test,آزمون
+2,19,they,آن‌ها
+2,19,tongue,زبان (عضو)
+2,19,type,نوع
+2,19,very,بسیار
+2,19,wait,منتظر ماندن
+2,20,accomplish,به انجام رساندن
+2,20,approve,تأیید کردن
+2,20,approximate,تقریبی
+2,20,barrier,مانع
+2,20,detect,تشخیص دادن
+2,20,duty,وظیفه
+2,20,elementary,ابتدایی
+2,20,failure,شکست
+2,20,gradual,تدریجی
+2,20,immigrant,مهاجر
+2,20,insert,وارد کردن
+2,20,instant,فوری، لحظه‌ای
+2,20,poverty,فقر
+2,20,pretend,وانمود کردن
+2,20,rank,رتبه
+2,20,recognition,شناسایی، قدردانی
+2,20,refrigerate,در یخچال نگه داشتن
+2,20,rent,اجاره
+2,20,retire,بازنشسته شدن
+2,20,statistic,آمار
+2,21,accident,تصادف
+2,21,astronaut,فضانورد
+2,21,awake,بیدار
+2,21,courage,شجاعت
+2,21,float,شناور بودن
+2,21,grant,اعطا کردن
+2,21,gravity,جاذبه
+2,21,jewel,جواهر
+2,21,miner,معدنچی
+2,21,mineral,ماده معدنی
+2,21,participate,شرکت کردن
+2,21,permission,اجازه
+2,21,pour,ریختن
+2,21,raw,خام
+2,21,satellite,ماهواره
+2,21,scale,مقیاس، ترازو
+2,21,skip,رد کردن، جا انداختن
+2,21,stretch,کشیدن، دراز کردن
+2,21,telescope,تلسکوپ
+2,21,underground,زیرزمینی
+2,22,alarm,زنگ هشدار
+2,22,arrest,دستگیر کردن
+2,22,award,جایزه
+2,22,breed,نژاد؛ پرورش دادن
+2,22,bucket,سطل
+2,22,contest,مسابقه
+2,22,convict,محکوم کردن
+2,22,festival,جشنواره
+2,22,garage,گاراژ
+2,22,journalist,روزنامه‌نگار
+2,22,pup,توله
+2,22,qualify,واجد شرایط بودن
+2,22,repair,تعمیر کردن
+2,22,resume,از سر گرفتن
+2,22,rob,دزدی کردن
+2,22,slip,لیز خوردن
+2,22,somewhat,تا حدی
+2,22,stable,پایدار
+2,22,tissue,بافت؛ دستمال کاغذی
+2,22,yard,حیاط؛ یارد
+2,23,best,بهترین
+2,23,card,کارت
+2,23,crowd,جمعیت
+2,23,day,روز
+2,23,dish,ظرف، غذا
+2,23,easy,آسان
+2,23,experience,تجربه
+2,23,hotel,هتل
+2,23,hour,ساعت
+2,23,light,نور؛ سبک
+2,23,market,بازار
+2,23,plan,برنامه
+2,23,price,قیمت
+2,23,shop,مغازه
+2,23,short,کوتاه
+2,23,station,ایستگاه
+2,23,surprise,غافلگیری
+2,23,system,سیستم
+2,23,taxi,تاکسی
+2,23,two,دو
+2,24,bath,حمام
+2,24,bend,خم شدن
+2,24,chew,جویدن
+2,24,disabled,معلول
+2,24,fantastic,فوق‌العاده
+2,24,fiction,داستان
+2,24,flag,پرچم
+2,24,inspect,بازرسی کردن
+2,24,journal,مجله، دفترچه خاطرات
+2,24,liquid,مایع
+2,24,marvel,شگفتی
+2,24,overcome,غلبه کردن
+2,24,recall,به یاد آوردن
+2,24,regret,پشیمانی
+2,24,soul,روح
+2,24,sufficient,کافی
+2,24,surgery,جراحی
+2,24,tough,سخت، مقاوم
+2,24,tube,لوله
+2,24,value,ارزش
+2,25,atom,اتم
+2,25,beautiful,زیبا
+2,25,breadth,پهنا
+2,25,comet,دنباله‌دار
+2,25,cover,پوشاندن
+2,25,despair,ناامیدی
+2,25,form,شکل، فرم
+2,25,fragment,قطعه، تکه
+2,25,galaxy,کهکشان
+2,25,gloom,تاریکی، غم
+2,25,large,بزرگ
+2,25,moon,ماه
+2,25,radiate,تابیدن
+2,25,roam,پرسه زدن
+2,25,solitary,تنها، منزوی
+2,25,spectrum,طیف
+2,25,sphere,کره
+2,25,star,ستاره
+2,25,status,وضعیت، جایگاه
+2,25,ugly,زشت
+2,26,accuse,متهم کردن
+2,26,adjust,تنظیم کردن، سازگار شدن
+2,26,amuse,سرگرم کردن
+2,26,coral,مرجان
+2,26,cotton,پنبه
+2,26,crash,تصادف کردن
+2,26,deck,عرشه کشتی
+2,26,engage,درگیر کردن، مشغول کردن
+2,26,firm,شرکت؛ محکم
+2,26,fuel,سوخت
+2,26,grand,باشکوه
+2,26,hurricane,طوفان
+2,26,loss,از دست دادن، باخت
+2,26,plain,ساده؛ دشت
+2,26,reef,صخره مرجانی
+2,26,shut,بستن
+2,26,strict,سختگیر
+2,26,surf,موج‌سواری کردن؛ گشت‌وگذار کردن
+2,26,task,وظیفه
+2,26,zone,منطقه
+2,27,apology,عذرخواهی
+2,27,bold,جسور، پررنگ
+2,27,bug,حشره؛ اشکال نرم‌افزاری
+2,27,capture,دستگیر کردن، تصرف کردن
+2,27,duke,دوک
+2,27,expose,آشکار کردن
+2,27,guilty,مجرم
+2,27,hire,استخدام کردن
+2,27,innocent,بی‌گناه
+2,27,language,زبان
+2,27,minister,وزیر
+2,27,ordinary,معمولی
+2,27,permanent,دائمی
+2,27,preserve,حفظ کردن
+2,27,pronounce,تلفظ کردن
+2,27,resemble,شبیه بودن
+2,27,symptom,علامت (بیماری)
+2,27,tobacco,تنباکو
+2,27,twin,دوقلو
+2,27,witch,جادوگر
+2,28,accompany,همراهی کردن
+2,28,bare,برهنه، خالی
+2,28,branch,شاخه
+2,28,breath,نفس
+2,28,bridge,پل
+2,28,cast,بازیگران؛ انداختن
+2,28,dare,جرئت کردن
+2,28,electronic,الکترونیکی
+2,28,inn,مسافرخانه
+2,28,net,تور، شبکه
+2,28,philosophy,فلسفه
+2,28,pot,قابلمه، گلدان
+2,28,seed,دانه، بذر
+2,28,sharp,تیز
+2,28,sort,نوع؛ دسته‌بندی کردن
+2,28,subtract,کم کردن
+2,28,tight,تنگ، محکم
+2,28,virtual,مجازی
+2,28,weigh,وزن کردن
+2,28,whisper,زمزمه کردن
+2,29,abstract,انتزاعی
+2,29,annual,سالانه
+2,29,clay,خاک رس
+2,29,cloth,پارچه
+2,29,curtain,پرده
+2,29,deserve,شایسته بودن
+2,29,feather,پر
+2,29,fertile,حاصلخیز
+2,29,flood,سیل
+2,29,furniture,مبلمان
+2,29,grave,قبر
+2,29,ideal,ایده‌آل
+2,29,intelligence,هوش
+2,29,obtain,به دست آوردن
+2,29,religious,مذهبی
+2,29,romantic,عاشقانه
+2,29,shell,صدف، پوسته
+2,29,shore,ساحل
+2,29,wheel,چرخ
+2,29,wooden,چوبی
+2,30,appliance,وسیله برقی
+2,30,basin,حوضچه، لگن
+2,30,broom,جارو
+2,30,caterpillar,کرم پروانه
+2,30,cupboard,کمد
+2,30,delicate,ظریف
+2,30,emerge,پدیدار شدن
+2,30,handicap,معلولیت
+2,30,hole,سوراخ
+2,30,hook,قلاب
+2,30,hop,جهیدن
+2,30,laundry,رختشویی
+2,30,pursue,دنبال کردن
+2,30,reluctant,بی‌میل
+2,30,sleeve,آستین
+2,30,spine,ستون فقرات
+2,30,stain,لکه
+2,30,strip,نوار؛ لخت کردن
+2,30,swear,قسم خوردن
+2,30,swing,تاب خوردن
